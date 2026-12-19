@@ -1,5 +1,5 @@
 ---
-title: "material-components"
+title: "Material Components"
 description: "https://m3.material.io/components/app-bars/overview"
 ---
 

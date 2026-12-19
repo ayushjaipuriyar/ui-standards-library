@@ -10,7 +10,7 @@ Unedited page-level extraction written by research agents. Reviewed summaries li
 - [Atlassian Design System (ADS) — raw extraction](/appendix/raw/atlassian/)
 - [GOV.UK Design System — raw extraction (components, patterns, accessibility, community)](/appendix/raw/govuk/)
 - [IBM Carbon Design System - raw extraction](/appendix/raw/ibm-carbon/)
-- [material-components](/appendix/raw/material-components/)
+- [Material Components](/appendix/raw/material-components/)
 - [Material 3 (m3.material.io) — Foundations and Styles, raw extraction](/appendix/raw/material-foundations/)
 - [Microsoft Fluent 2 + Windows design guidance - raw extraction](/appendix/raw/microsoft-fluent/)
 - [Nielsen Norman Group — raw article extraction](/appendix/raw/nngroup/)

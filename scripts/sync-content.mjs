@@ -30,6 +30,17 @@ function takeTitle(text, fallback) {
   return { title: m[1].trim(), body: text.replace(m[0], '').replace(/^\n+/, '') };
 }
 
+const KNOWN_WORDS = { nngroup: 'NN/g', ibm: 'IBM', govuk: 'GOV.UK', ux: 'UX', hci: 'HCI', ai: 'AI' };
+
+// Raw extraction files sometimes have a slug as their H1; make those readable.
+function prettyTitle(title) {
+  if (!/^[a-z0-9-]+$/.test(title)) return title;
+  return title
+    .split('-')
+    .map((w) => KNOWN_WORDS[w] ?? w.charAt(0).toUpperCase() + w.slice(1))
+    .join(' ');
+}
+
 function firstParagraph(body) {
   const out = [];
   for (const line of body.split('\n')) {
@@ -69,7 +80,9 @@ const warnings = [];
 async function convert(fromFile, toFile, { raw = false } = {}) {
   const text = await readFile(fromFile, 'utf8');
   const base = path.basename(fromFile, '.md');
-  const { title, body } = takeTitle(text, base);
+  const parsed = takeTitle(text, base);
+  const title = raw ? prettyTitle(parsed.title) : parsed.title;
+  const body = parsed.body;
   const order = Number((base.match(/^(\d+)/) ?? [])[1]) || undefined;
   const outPath = path.join(destRoot, toFile);
 

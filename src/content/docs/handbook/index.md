@@ -19,8 +19,8 @@ Every claim is labelled:
 |---|---|---|
 | 01 Product design philosophy | `01-product-design-philosophy.md` | First pass |
 | 02 HCI and cognitive psychology | `02-hci-and-cognitive-psychology.md` | First pass |
-| 03 Visual design | `03-visual-design.md` | Planned |
-| 04 Colour systems | `04-colour-systems.md` | Planned |
+| 03 Visual design | `03-visual-design.md` | First pass |
+| 04 Colour systems | `04-colour-systems.md` | First pass |
 | 05 Typography | `05-typography.md` | First pass |
 | 06 Layout and space | `06-layout-and-space.md` | First pass |
 | 07 Components | `07-components.md` | First pass |

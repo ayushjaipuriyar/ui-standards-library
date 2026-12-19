@@ -3,7 +3,7 @@ import starlight from '@astrojs/starlight';
 import sitemap from '@astrojs/sitemap';
 
 // Override SITE_URL after the first deploy, or when a custom domain is attached.
-const site = process.env.SITE_URL || 'https://ui-standards-library.workers.dev';
+const site = process.env.SITE_URL || 'https://ui-standards-library.ayushjaipuriyar21.workers.dev';
 
 export default defineConfig({
   site,

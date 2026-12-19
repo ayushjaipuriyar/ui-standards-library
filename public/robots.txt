@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ui-standards-library.workers.dev/sitemap-index.xml
+Sitemap: https://ui-standards-library.ayushjaipuriyar21.workers.dev/sitemap-index.xml
