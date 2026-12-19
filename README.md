@@ -43,7 +43,7 @@ The first deploy prints the live `*.workers.dev` URL. `wrangler.jsonc` holds the
 
 ### Custom domain
 
-Later, add a route or custom domain in `wrangler.jsonc` (the zone must be on the same Cloudflare account), set `SITE_URL`, and redeploy.
+The site is served at `ui.ayushjaipuriyar.com` via a `custom_domain` route in `wrangler.jsonc`. The zone must be on the same Cloudflare account. To change it, edit the route pattern, set `SITE_URL`, and redeploy.
 
 ## GitHub Actions
 
