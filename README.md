@@ -1,5 +1,7 @@
 # UI Standards Library
 
+**Live: https://ui.ayushjaipuriyar.com** · **Repo: https://github.com/ayushjaipuriyar/ui-standards-library**
+
 A static documentation site publishing a design-guidelines research library: 9 organisation documents, a 15-volume master handbook, reference handbooks and raw extraction appendices. Built with [Astro](https://astro.build) + [Starlight](https://starlight.astro.build), deployed to Cloudflare Workers static assets.
 
 ## Requirements
