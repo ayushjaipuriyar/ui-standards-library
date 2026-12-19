@@ -28,6 +28,23 @@ export default defineConfig({
         { label: 'Appendix: raw extractions', items: [{ autogenerate: { directory: 'appendix' } }] },
       ],
       customCss: ['./src/styles/custom.css'],
+      head: [
+        { tag: 'meta', attrs: { property: 'og:image', content: `${site}/og-image.png` } },
+        { tag: 'meta', attrs: { name: 'twitter:card', content: 'summary_large_image' } },
+        { tag: 'meta', attrs: { name: 'twitter:image', content: `${site}/og-image.png` } },
+        {
+          tag: 'script',
+          attrs: { type: 'application/ld+json' },
+          content: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'WebSite',
+            name: 'UI Standards Library',
+            url: site,
+            description:
+              'Design guidelines, principles and research from nine leading design systems, organised for product, UX, UI and engineering decisions.',
+          }),
+        },
+      ],
       editLink: {
         baseUrl: 'https://github.com/ayushjaipuriyar/ui-standards-library/edit/main/',
       },
