@@ -1,0 +1,1893 @@
+---
+title: "material-components"
+description: "https://m3.material.io/components/app-bars/overview"
+---
+
+:::caution[Unedited extraction]
+This page was written by research agents directly from the source documentation. It is **unedited**: expect uneven depth, duplicated rules and extraction artefacts. The reviewed summaries live in **Organisations**.
+:::
+
+## App bars
+https://m3.material.io/components/app-bars/overview
+- [standard] Focus on describing the current page and provide 1–2 essential actions
+- [recommendation] (Use a toolbar to display page actions)
+- [recommendation] Can animate on and off screen with another bar of controls, like a row of chips
+- [recommendation] The new medium flexible and large flexible app bars come with significant improvements, and should replace medium and large app bars, which are no longer recommended.
+- [recommendation] Medium and large app bars are no longer recommended
+- [recommendation] Use an app bar to provide content and actions related to the current page, such as page navigation actions, headlines, images, and 1–2 essential actions.
+- [recommendation] The information and actions in the app bar should be contextual and specific to a page, but can also include global product controls, such as search or notifications.
+- [standard] App bars should only have one action, two if necessary.
+- [recommendation] The primary action should alter or exit the entire page, like Send, Save, or Edit.
+- [recommendation] If the product has many actions, place those in a toolbar.
+- [recommendation] Avoid placing an overflow menu in the app bar when possible.
+- [recommendation] To boost visibility of a primary action, change the style of the icon button to filled or tonal, and consider using a wide icon button.
+- [recommendation] Avoid using multiple filled or tonal buttons.
+- [standard] Search app bar
+- [recommendation] Use on home pages when search is key to the product.
+- [recommendation] Use in dense layouts or when a page is scrolled.
+- [recommendation] Use to display a larger headline.
+- [recommendation] It can collapse into a small app bar on scroll.
+- [recommendation] Use to emphasize the headline of the page.
+- [recommendation] Use a search app bar to provide an emphasized entry-point to open the search view.
+- [standard] Search bars should always include the word Search.
+- [recommendation] They can use various capitalization styles depending on the product.
+- [standard] Search [Product]
+- [recommendation] In addition to a trailing avatar, search app bars can have up to two trailing icons on mobile.
+- [recommendation] Trailing icons can be placed inside or outside the search bar.
+- [recommendation] The leading element of a search app bar can be used for a product’s logo to brand the app’s overall experience.
+- [recommendation] This logo can be purely cosmetic, or can trigger an action like returning to the home screen or refreshing it.
+- [recommendation] Avoid using a logo to open an expanded navigation rail.
+- [standard] Don’t use more than two trailing icon buttons with an avatar.
+- [recommendation] If more actions are needed, place them in a toolbar instead.
+- [recommendation] There should be up to four trailing icons on larger screens.
+- [recommendation] By default, search containers in app bars use the surface container color to distinguish it from the app background.
+- [recommendation] If the background is darker, use a lighter container color on the search bar, like surface bright.
+- [standard] When choosing alternate colors, make sure the search text and container have at least 3:1 contrast for readability.
+- [recommendation] Avoid changing the position or shape of the container.
+- [standard] Always use the default height of the app bar, and make it span the full width of the window.
+- [recommendation] Image logos can be used in app bars to bolster brand identity or visual appeal.
+- [recommendation] The image should be high quality and pertinent, and shouldn’t disrupt the app bar's functionality.
+- [recommendation] The leading button should be used for navigating the product.
+- [recommendation] Headline text should be brief enough to easily fit in the app bar.
+- [recommendation] In medium flexible and large flexible app bars, the headline can wrap to a second line.
+- [standard] Don’t truncate the headline text.
+- [recommendation] Headlines can be aligned to the leading edge or centered.
+- [recommendation] Subtitles can add additional context to a page.
+- [recommendation] These can be leading-aligned or center-aligned with the headline text.
+- [recommendation] Up to two icon buttons can be placed after the headline, aligned to the trailing edge of the app bar.
+- [recommendation] Place most-used actions closest to the leading edge.
+- [recommendation] Avoid using these buttons to open a menu with more actions.
+- [standard] If changing the icon button color style to filled or tonal, only use one icon button.
+- [recommendation] Use filled icons when possible for the best visibility.
+- [recommendation] Outlined icons can also be used, particularly for unselected toggle buttons.
+- [standard] It should always span 100% of the window width.
+- [recommendation] Resizing may cause actions at the trailing edge of the app bar to collapse into an overflow menu at smaller breakpoints.
+- [recommendation] The search container of the search app bar should fill 100% of the space between leading and trailing app bar elements until it reaches 312dp.
+- [standard] Then, it should only grow further to fill 50% of that space.
+- [recommendation] App bars should initially be the same color as the background, then fill with a contrasting color on scroll to provide visual separation from the background.
+- [recommendation] The app bar can remain on a page at all times, or can hide and reappear when scrolling.
+- [recommendation] To focus more on body content, consider setting the app bar container to be transparent on scroll.
+- [standard] Make sure icon buttons have a container fill.
+- [recommendation] Consider using narrow-width icon buttons for actions, like Back, to reduce the amount of space they take up.
+- [recommendation] Selecting the search bar should open the search view component.
+- [recommendation] When scrolled, medium flexible and large flexible app bars can transform into small app bars.
+- [recommendation] They should remain small until the page is scrolled back to the top.
+- [standard] Don’t transform app bars into a search app bar.
+- [standard] Maintain access to app bar actions when the content is scrolled
+- [recommendation] When navigating to an interactive element, a focus indicator appears to show that action can be taken.
+- [standard] Focus should initially land on the leading button, since it’s the first interactive element of the app bar.
+- [recommendation] On search app bars, use the default color roles when possible.
+- [standard] Search container: surface container
+- [standard] Search label: on surface variant
+- [standard] On darker backgrounds, search bar containers can use the surface bright role to maintain strong visual contrast.
+- [standard] If mapping to other color roles, make sure the text and container have 3:1 contrast to ensure readability.
+- [standard] The accessibility label for a title should be the same as the content within the title.
+- [standard] If needed, add additional context to the accessibility label to ensure users understand what page they’re on or what content is being shown.
+- [standard] Label icon buttons according to their accessibility guidelines.
+
+## Badges
+https://m3.material.io/components/badges/overview
+- [recommendation] Can contain labels or numbers
+- [recommendation] Limit content to four characters, including a +
+- [standard] Keep the default color mapping
+- [recommendation] A large badge contains label text communicating item count information.
+- [recommendation] Badges use a color intended to stand out against labels, icons, and navigation elements.
+- [recommendation] Use the default color mapping to avoid color conflict issues.
+- [recommendation] Label large badges with counts or a status.
+- [standard] The maximum number of characters within large badge label text is four, including a + to indicate more.
+- [standard] Use the recommended maximum character count to ensure labels don’t extend beyond the badge container.
+- [standard] The accessibility label for a badge item will be read after its navigation destination.
+
+## Bottom sheets
+https://m3.material.io/components/bottom-sheets/overview
+- [recommendation] Use bottom sheets at compact and medium breakpoints
+- [recommendation] Content should be secondary, and not the product’s main content
+- [recommendation] Bottom sheets can be dismissed in order to interact with the main content
+- [recommendation] Bottom sheets are a versatile component that can contain a wide variety of information and layouts, including menu items (in list or grid layouts), actions, and supplemental content.
+- [standard] A container is the only required element of a bottom sheet.
+- [recommendation] Bottom sheet layouts can vary widely to support the kinds of content they contain.
+- [standard] The container is the only required element of a bottom sheet.
+- [recommendation] List items can include label text, icons, and text buttons, among other elements.
+- [recommendation] Dividers can be used to separate related content in bottom sheets.
+- [recommendation] Bottom sheets can include thumbnails for an avatar or logo.
+- [recommendation] Bottom sheets can include photos, illustrations, and other graphics, such as weather icons.
+- [recommendation] Bottom sheets can include video.
+- [recommendation] Standard bottom sheets co-exist with the screen’s main UI region and allow for simultaneously viewing and interacting with both regions, especially when the main UI region is frequently scrolled or panned.
+- [recommendation] Use a standard bottom sheet to display content that complements the screen’s primary content, such as an audio player in a music app.
+- [recommendation] Standard bottom sheets can contain supplementary content that continues below the screen, such as location information over a map.
+- [standard] Like dialogs, modal bottom sheets appear in front of app content, disabling all other app functionality when they appear, and remaining on screen until confirmed, dismissed, or a required action has been taken.
+- [standard] Use a modal bottom sheet as an alternative to inline menus or simple dialogs on mobile, especially when offering a long list of action items, or when items require longer descriptions and icons.
+- [standard] Modal bottom sheets are used in mobile apps only.
+- [recommendation] To provide access to its top actions, the initial vertical position of modal bottom sheets is capped at 50% of the screen height.
+- [recommendation] Modal bottom sheets whose contents exceed 50% of the screen height can then be pulled across the full screen and scrolled internally to access their remaining items.
+- [recommendation] Using a close affordance within the bottom sheet’s app bar, if available
+- [recommendation] However, this can be overridden if needed.
+- [recommendation] For more complex tasks and flows, consider using a non-transient surface such as a floating sheet.
+- [recommendation] At expanded breakpoints and larger, like on desktop, a bottom sheet can be swapped for a side sheet that shows similar content.
+- [recommendation] Bottom sheets can offer an expansion option where the sheet is fully raised and toggled between a collapsed and expanded state.
+- [recommendation] This provides a more predictable footprint of the sheet, and can be set by the system or toggled by the user.
+- [recommendation] The drag handle can be dragged or selected to change the bottom sheet height.
+- [recommendation] Sheets should be able to cycle through preset heights and close completely without dragging.
+- [standard] Selecting the drag handle should toggle through preset heights or close the sheet, while selecting the scrim should always close the bottom sheet.
+- [recommendation] If the bottom sheet has multiple preset heights but can’t use a drag handle, Material requires the inclusion of a single-pointer alternative to change height.
+- [recommendation] Bottom sheets can be horizontally scrolled, independent of the rest of the screen’s content.
+- [standard] Resize bottom sheets without having to rely on touch gestures
+- [recommendation] The optional drag handle can be focused in the tab order and interacted with using non-touch inputs, such as keyboard or switch controls.
+- [recommendation] Include a single-pointer alternative for any action that can be completed by dragging.
+- [standard] Drag handles should cycle the bottom sheet through available heights when selected.
+- [standard] If a drag handle can’t be used, add a button to do this action.
+- [standard] Label only the drag handle.
+
+## Button groups
+https://m3.material.io/components/button-groups/overview
+- [standard] Support for single-select, multi-select, and selection-required
+- [recommendation] Use instead of segmented button, which is no longer recommended
+- [recommendation] By default, all buttons in a standard group should be the same size (XS to XL) and shape (round or square).
+- [standard] Only use multiple sizes in a group for hero moments
+- [recommendation] Avoid mixing sizes frequently
+- [standard] Only use a different shape in a group when a button is selected, or to add meaning or contrast
+- [recommendation] Connected button groups help people select options, switch views, or sort elements in a page.
+- [standard] They behave similarly to standard groups, except they don’t affect adjacent buttons.
+- [recommendation] Connected groups should replace the baseline segmented button, which is no longer recommended.
+- [recommendation] Use connected button groups when the button content is related, and buttons can be selected.
+- [recommendation] Connected button groups should be used for single or multi-select patterns that use toggle buttons.
+- [recommendation] Avoid using a connected group when none of the buttons can be toggled.
+- [recommendation] Avoid mixing color styles in connected button groups; it can make selection and emphasis unclear.
+- [recommendation] The standard button group container has padding between buttons so they can animate width and shape without disrupting the product layout.
+- [recommendation] The connected button group should span the width of the page or surface it’s placed on, increasing the button widths inside.
+- [recommendation] In larger windows, consider adding a maximum width to the connected group to avoid it growing too wide.
+- [recommendation] Button groups should move through layouts together in a single line.
+- [recommendation] Multiple button groups can be stacked to keep items close together.
+- [standard] However, button groups don’t interact vertically.
+- [recommendation] If adjusting button width manually, avoid stretching icon buttons beyond the wide setting.
+- [recommendation] In compact windows, consider using smaller, narrower buttons so all buttons in the button group can fit.
+- [recommendation] In large and extra large windows, consider using larger, wider buttons to better fill in the available space.
+- [standard] When scaling to larger breakpoints, make sure that the visual hierarchy of each button is preserved using qualities like color and size.
+- [recommendation] Buttons at the trailing edge of the button group can be customized to collapse into an overflow menu at smaller breakpoints, and become visible again at larger sizes.
+- [recommendation] Place the overflow menu at the trailing end of the group.
+- [standard] In a connected button group, only the shape of the pressed button changes.
+- [recommendation] A selected button should change shape from round to square, or square to round.
+- [standard] Navigate to and interact with each button in the group
+- [standard] Each button in a group should have a minimum 48x48dp target.
+- [standard] Extra small and small button groups have larger inner padding to ensure accessible targets.
+- [standard] Avoid reducing the padding in these sizes.
+- [standard] Initial focus should land on the first button in the group and then move to each button.
+- [standard] Use Tab to navigate to a button group, the arrow keys to navigate between each item in the group, and Space or Enter to select a focused button.
+- [standard] The button group container doesn't need to be labeled.
+- [standard] Label each button according to the button and icon button accessibility guidance.
+
+## Buttons
+https://m3.material.io/components/buttons/overview
+- [recommendation] Can contain an optional leading icon
+- [standard] Keep labels concise and use sentence case
+- [recommendation] Buttons now have a wider variety of shapes and sizes, toggle functionality, and can change shape when selected.
+- [recommendation] 16dp (recommended to match padding of new sizes)
+- [recommendation] 24dp (no longer recommended)
+- [recommendation] Buttons communicate actions that people can take.
+- [recommendation] They can also be placed within standard button groups.
+- [recommendation] Too many buttons on a screen can disrupt the visual hierarchy.
+- [recommendation] Consider placing additional actions in a navigation rail, set of chips, text links, or icon buttons.
+- [recommendation] A button group is a collection of buttons that relate to each other and can respond to one another.
+- [recommendation] Both buttons and icon buttons can be used inside a button group.
+- [recommendation] Buttons with primary actions should have a higher visual emphasis through size, color, or shape.
+- [standard] Toggle buttons should be used for binary selections, such as Save or Favorite.
+- [recommendation] When toggle buttons are pressed, they can change color, shape, and labels.
+- [standard] Toggle buttons should use an outlined icon when unselected, and a filled version of the icon when selected.
+- [recommendation] If a filled version doesn’t exist, increase the weight instead.
+- [recommendation] If the label changes on selected or unselected states, be mindful of the character count.
+- [recommendation] Changing the label significantly is disruptive to the user and the page layout.
+- [recommendation] Label text is the most important element of a button.
+- [recommendation] It should be very brief, ideally 1–3 words.
+- [standard] Use sentence case, which only capitalizes the first word and proper nouns.
+- [standard] Don’t truncate or wrap label text.
+- [standard] It should always be fully visible on a single line.
+- [recommendation] Use caution when putting these buttons next to visually similar elements, such as chips or large text.
+- [recommendation] Button containers hold the label text and optional icon.
+- [standard] Buttons with the text color style have a visible container only when hovered, focused, or pressed.
+- [recommendation] They should be placed on the leading side of the button, before the label text.
+- [standard] To avoid overusing shadows, use the elevated style only when absolutely necessary, such as when the button requires visual separation from a visually prominent background.
+- [recommendation] Buttons at higher elevations typically have more emphasis in a design, and should be used sparingly.
+- [recommendation] For high emphasis, consider the filled style instead.
+- [recommendation] The filled button style has the most visual impact after the FAB, and should be used for important, final actions that complete a flow, like Save, Join now, or Confirm.
+- [standard] Since they have such strong emphasis, the filled style should be used sparingly, ideally for only one action on a page.
+- [recommendation] In some cases, filled buttons can use tertiary colors.
+- [recommendation] Tonal buttons use the secondary color mapping.
+- [recommendation] They should be placed on simple backgrounds, not visually prominent backgrounds such as images or videos.
+- [recommendation] The text button style should be used for the lowest priority actions, especially when presenting multiple options.
+- [standard] Don’t underline the text button.
+- [recommendation] Use hyperlinked body text instead to emphasize links.
+- [standard] Since text buttons don’t have a visible container in their default state, they don’t distract from nearby content.
+- [standard] However, since there’s no container, the label text color must always be recognizable from non-button text and elements.
+- [recommendation] In cards, text buttons help maintain an emphasis on card content.
+- [recommendation] Dialogs use text buttons because the absence of a container helps unify the action with the dialog text.
+- [standard] When scaling layouts for large screen devices, buttons can adapt their visual presentation, size, alignment, and arrangement to fit different contexts and user needs.
+- [recommendation] Choose the best button position based on screen size.
+- [recommendation] The icon and label text in a button stay centered and grouped as the button's width changes.
+- [recommendation] Buttons can be customized to change size and scaling behavior across different breakpoints.
+- [recommendation] To avoid creating very long buttons in large windows, constrain button width or place buttons beside other elements.
+- [recommendation] The size and placement of buttons can change as parent containers, such as cards, adapt for larger screens.
+- [standard] Keep items, including buttons, in the same order between large and small screens to provide a consistent experience for screen readers and keyboard navigation.
+- [standard] Use a button to perform an action
+- [standard] Navigate to and activate a button
+- [recommendation] Enabled buttons need a 3:1 contrast ratio with the background to meet accessibility best practices.
+- [standard] This is measured from the container for elevated, filled, and tonal button styles, and the label text for outlined and text button styles.
+- [standard] Avoid excessive text wrapping or truncation by choosing concise strings.
+- [standard] On Android, button labels should be kept concise enough to fit within two lines after the text size is increased to 200%.
+- [standard] If a button label exceeds this limit and gets truncated, provide an alternative way to access the full content in a single tap.
+- [standard] On the web, you can use a modified motion curve to avoid resonant effects from overlapping animations.
+- [standard] The accessibility label for a button should match the visible label text on the button such as Done, Send, or Reply.
+- [standard] It can contain extra contextual information if necessary.
+
+## Cards
+https://m3.material.io/components/cards/overview
+- [recommendation] Use cards to contain related elements
+- [recommendation] Contents can include anything from images to headlines, supporting text, buttons, and lists
+- [recommendation] Can also contain other components
+- [recommendation] Use a card to display content and actions on a single topic.
+- [recommendation] Cards should be easy to scan for relevant and actionable information.
+- [recommendation] Elements like text and images should be placed on cards in a way that clearly indicates hierarchy.
+- [recommendation] Cards can serve as entry points into deeper levels of detail or navigation, such as a music album or details on an upcoming vacation.
+- [recommendation] Cards can be displayed together in a grid, vertical list, or carousel.
+- [recommendation] Each provides the same legibility and functionality, so the variant you use depends on style alone.
+- [standard] The card container is the only required element in a card.
+- [recommendation] Card layouts can vary to support the kinds of content they contain.
+- [standard] The card container is the only required element of a card.
+- [recommendation] Content can have different levels of visual emphasis depending on importance.
+- [recommendation] Card layouts vary to support the kinds of content they contain.
+- [recommendation] Dividers can separate regions in cards or indicate areas of a card that can expand.
+- [recommendation] Cards can include thumbnails for an avatar or logo.
+- [recommendation] Cards can include photos, illustrations, and other graphics, such as weather icons.
+- [recommendation] Cards can include video.
+- [recommendation] It isn’t recommended to place text or icons on images.
+- [standard] If it’s necessary, ensure the background image provides sufficient contrast for the text to meet accessibility standards.
+- [standard] Add a translucent scrim or bounding shape beneath the text or icon to help ensure proper contrast.
+- [recommendation] Cards can be one large touch target triggering an expanded detail screen.
+- [recommendation] Cards can include buttons for actions such as Learn more or Add to cart.
+- [recommendation] Cards can include icon buttons for actions such as Save, Heart, or Leave a 4-star review.
+- [recommendation] Cards can also include chips, sliders, checkboxes, and other selection controls.
+- [recommendation] There can be a link in the supporting text on a card.
+- [recommendation] Multiple cards can be grouped together into collections displayed in a grid, list, or carousel.
+- [recommendation] Card collections can be filtered in a variety of ways, including by date or alphabetical order.
+- [standard] If a collection can be filtered, the filter must apply to each card in the collection.
+- [standard] Filter or sorting options should be placed outside of the card collection.
+- [recommendation] Organize card collections so that they'e easy to use.
+- [recommendation] Cards can be displayed together in a grid.
+- [recommendation] The default grid can be customized in code to show cards in staggered or mosaic grids.
+- [recommendation] Cards can be displayed together in a vertical list.
+- [recommendation] Cards can be displayed together in a horizontal row or carousel.
+- [recommendation] As cards scale to adapt to different breakpoints, their position and alignment can also change.
+- [recommendation] Cards and their elements can align left, right, or center as the layout scales.
+- [standard] Adjust the layout of cards to meet the ergonomic needs of large screens.
+- [standard] Allow components like lists, cards, and images to optimize space while filling the region of a screen that suits a device breakpoint’s ergonomic needs.
+- [recommendation] When designing for large screens with an expanded breakpoint, use multiple columns to display content.
+- [recommendation] Avoid extending UI elements across the screen when possible.
+- [recommendation] On larger screens, rearrange groups of related cards into horizontal rows or carousels, to allow for better content organization.
+- [recommendation] On smaller screens with the compact breakpoint, consider swapping cards for lists, which can display images and text in a more compact form.
+- [standard] Make sure that controls, actions, and other component-specific elements are maintained.
+- [recommendation] Cards can use a container transform transition pattern to reveal additional content.
+- [recommendation] Cards can use a forward and backward transition pattern to navigate between screens at consecutive levels of hierarchy.
+- [recommendation] A swipe gesture can be performed on a single card at a time, anywhere on that card.
+- [standard] Dismiss a card
+- [standard] Change the state of a card, such as flagging or archiving it
+- [recommendation] Card content that’s taller than the maximum card height is truncated and doesn’t scroll, but can be displayed by expanding the height of a card.
+- [standard] A card can expand beyond the maximum height of the screen, in which case the card scrolls within the screen.
+- [recommendation] On a desktop device, card content can expand and scroll within a card.
+- [standard] Navigate to a card and the elements within a card
+- [standard] Get appropriate feedback based on input type documented under Interaction & style
+- [recommendation] A card can be a non-actionable container that holds actions like buttons and links, or it can be directly actionable without any buttons or links.
+- [standard] This is to avoid stacking actionable elements.
+- [standard] Non-actionable cards don’t ripple.
+- [standard] To meet Material's accessibility standards, any dragging and swiping interactions need a single-pointer alternative, like selecting the same actions from a menu.
+- [standard] It isn’t recommended to place menus on top of the card on the draggable state.
+- [recommendation] If doing so is necessary, ensure that the interaction can be completed.
+- [standard] Non-actionable cards don’t have a hover state.
+- [recommendation] This provides a visual cue to a person that the destination is now focused and an action can be taken.
+- [standard] A person can Tab to navigate between actionable elements of the cards.
+- [standard] When engaging with a focused actionable card or element using the Space or Enter key, an action is performed or a secondary action is available, such as a menu.
+- [standard] Within the menu, a person is able to Arrow through the menu items, Space or Enter to select an item, or Tab to exit.
+- [recommendation] All interactive elements of cards need a tab stop so they can be focused.
+- [standard] The informative contents of a card are verbalized when navigating to them using a screen reader.
+- [standard] All actionable elements must receive both screen reader and keyboard focus.
+- [standard] Directly actionable cards can have the button or link role, depending on how they’re used.
+- [standard] Non-actionable cards are purely containers, so they don’t need a role.
+
+## Carousel
+https://m3.material.io/components/carousel/overview
+- [recommendation] Contain visual items like images or video, along with optional label text
+- [recommendation] Layouts can be start-aligned or center-aligned
+- [recommendation] Carousel items emphasize visuals, but can also contain brief text that adapts to the item size.
+- [recommendation] All of these layouts can be centered, though center-aligned hero is the most common centered carousel.
+- [recommendation] Recommended for uncontained layouts.
+- [recommendation] Recommended for multi-browse, hero, and full-screen layouts
+- [recommendation] Choose the best carousel layout for your product.
+- [recommendation] | Best used for
+- [standard] Carousel items must be fully visible on-screen (except for the uncontained layout).
+- [recommendation] When scrolled, items automatically change size and snap into place to maintain the same layout.
+- [standard] On vertically-scrolling pages, carousels require an accessible way to view all the items without horizontally scrolling.
+- [recommendation] If the carousel has a header, you can use an arrow icon button instead.
+- [recommendation] The multi-browse layout is best for browsing many items at once, like photos or event feeds.
+- [standard] Snap-scrolling is recommended to ensure items are recognizable and consistently sized.
+- [standard] Avoid using this layout if the carousel items need lots of text or have complicated imagery.
+- [standard] At compact breakpoints, only show up to three carousel items if they have text.
+- [standard] If you need to show more than three items, make sure the images and content are easy to understand and recognize.
+- [recommendation] Since items don't change size, this layout can be customized to show more text or other UI above or below each item without the text being masked or cropped.
+- [recommendation] Item widths can range anywhere between 9:16 for min width size to 16:9 for max width.
+- [standard] Only use this carousel layout if the items have various widths.
+- [recommendation] The hero layout is best for spotlighting content that needs more attention, like movie, shows, or other media thumbnails.
+- [recommendation] Use snap-scrolling so users can easily cycle through items one at a time.
+- [recommendation] The full-screen layout is best used for immersive experiences like video articles, featured headlines, or items that are visually rich.
+- [recommendation] It can contain text and other UI elements on top of the image.
+- [recommendation] This layout works best with content that is taller than it is wide, and scrolls vertically.
+- [standard] It only works in portrait orientation in compact and medium breakpoints.
+- [standard] Don't use this layout in landscape orientation.
+- [recommendation] Use snap-scrolling for full-screen layouts.
+- [standard] Don't use default scrolling.
+- [recommendation] The number of carousel items visible in the container can change based on the carousel layout and breakpoint.
+- [recommendation] There are three dynamic widths an item can be: large, medium, and small.
+- [recommendation] Large items have a max width that can be adjusted.
+- [standard] Large items must remain big enough to be easy to understand and recognize.
+- [recommendation] When the large item's max width is narrow enough, more items can be shown on screen at once.
+- [standard] At compact breakpoints, this is only recommended for carousels with simple imagery.
+- [recommendation] Item text is optional and should be brief.
+- [recommendation] If your carousel items require a lot of text, consider using the uncontained layout, which can show more information, or use a series of cards instead.
+- [recommendation] Content within a carousel item can adapt dynamically based on the container and breakpoint.
+- [standard] Text should always be understandable at each size.
+- [recommendation] Consider adapting the text to use brief labels on smaller carousel items.
+- [recommendation] At compact breakpoints, carousels can comfortably show up to three carousel items at once.
+- [standard] Full-screen carousels only ever show one item at once.
+- [recommendation] They can stop anywhere in the container.
+- [standard] Only use this for the uncontained layout.
+- [recommendation] Use this for multi-browse, hero, and full-screen layouts.
+- [standard] In full-screen layouts, make sure the carousel items snap to the edges of the carousel container.
+- [recommendation] Avoid letting them scroll freely or stop halfway.
+- [standard] Full-screen layouts must use snap-scrolling.
+- [standard] Navigate to the carousel container
+- [standard] Navigate between different carousel items
+- [standard] Activate a carousel item
+- [standard] Skip over the carousel items
+- [standard] Place the arrow icon directly next to the header or in the same row.
+- [standard] Make sure the header is also displayed on the page of all carousel items.
+- [recommendation] Avoid customizing the accessibility solution when possible.
+- [recommendation] However, if your product needs an alternative solution, consider adding a Show all button in nearby navigation, or add alternative control buttons close to the carousel.
+- [standard] Avoid adding UI elements, like arrows or other icons, within or beside the carousel.
+- [standard] When navigating to a carousel using assistive technology, use Tab to place initial focus on the first carousel item.
+- [standard] Then, use Tab or the arrow keys to navigate the carousel items.
+- [standard] Use the up and down arrow keys to leave the carousel and focus on the next element on the page, like the Show all button.
+- [standard] Each carousel may have a different number of items, so the label reads out the total amount of items and the current item in focus.
+- [standard] When reduced motion settings are turned on, the parallax effect should be removed and carousel items should no longer expand as they come into view.
+- [standard] Make sure carousels with reduced motion reach the edges of the window to avoid clipping visuals.
+- [standard] For hero carousels with reduced motion, the small carousel item is only partially shown on screen.
+
+## Checkbox
+https://m3.material.io/components/checkbox/overview
+- [recommendation] Use checkboxes (instead of switches or radio buttons) if multiple options can be selected from a list
+- [recommendation] Label should be scannable
+- [standard] Select one or more options from a list
+- [standard] Turn an item on or off in a desktop environment
+- [recommendation] Checkboxes should be used instead of switches if multiple, related options can be selected from a list.
+- [recommendation] Use checkboxes to select multiple related options in a list.
+- [recommendation] Use radio buttons to select a single option in a list.
+- [recommendation] Use switches to select standalone or more verbose options in a list, like settings.
+- [recommendation] In expanded breakpoints, placing checkboxes within a contained region such as a side sheet can help group related controls and available actions.
+- [recommendation] Multiple checkboxes in a list can be selected.
+- [recommendation] Checkboxes can have a parent-child relationship with other checkboxes.
+- [recommendation] If used to turn something on or off, the action should be immediately executed.
+- [standard] Navigate to a checkbox
+- [standard] Toggle the checkbox on and off
+- [standard] Get appropriate feedback based on input type documented under Interaction & style
+- [standard] Users should be able to select either the text label or the checkbox to select an option.
+- [recommendation] Checkboxes can be selected or unselected regardless of the state of the other checkboxes in a group.
+- [standard] Don't apply density to checkboxes by default — this lowers their targets below our best practice of 48x48 CSS pixels.
+- [standard] Instead, give people a way to choose a higher density, like selecting a denser layout or changing the theme.
+- [recommendation] To ensure that this density setting can be easily reverted when it's active, keep all the targets to change it at minimum 48x48 CSS pixels each.
+- [standard] The accessibility label for an individual checkbox is typically the same as its adjacent text label.
+
+## Chips
+https://m3.material.io/components/chips/overview
+- [recommendation] Use chips to allow user input or to filter information
+- [recommendation] Elevation configuration can be used to provide more visual separation
+- [recommendation] Assist chips and suggestion chips are recommended to become XS buttons, with square and outlined or elevated styling
+- [recommendation] For filter, assist, and suggestion: Icon color uses on surface variant instead of primary
+- [recommendation] For assist and suggestion: Label text uses on surface variant instead of on surface
+- [recommendation] Use them to help people accomplish their current task faster and easier.
+- [recommendation] Use buttons for primary choices, like starting or ending tasks.
+- [recommendation] Use chips for secondary choices, like refining results or offering additional options.
+- [recommendation] For actions, use an assist chip
+- [recommendation] To filter results, use a filter chip
+- [recommendation] For content generated by a product, use a suggestion chip
+- [recommendation] For content generated by a person, use an input chip
+- [standard] Filter chips use tags or descriptive words to filter content.
+- [recommendation] They can be a good alternative to button groups, multi-select button groups, or checkboxes when viewing a list or search results.
+- [recommendation] A leading checkmark icon can be added to the starting edge of the chip to clarify selection.
+- [recommendation] Write filter chips with nouns that describe the category to include in the results.
+- [recommendation] Avoid negative phrases like Exclude images.
+- [standard] Tap a chip to select it.
+- [recommendation] Multiple chips can be selected or unselected.
+- [recommendation] Avoid mixing chip set behaviors.
+- [recommendation] All chip sets on a page should be either single-select or multi-select.
+- [recommendation] Note: Full support for Wiz, with a clear button affordance, is in progress.
+- [recommendation] Filter chips can be used with other components, such as search fields and sheets.
+- [standard] Filter chips should be used to present multiple options.
+- [recommendation] Text input by a user should be converted into input chips.
+- [recommendation] Input chips should be editable when selected.
+- [recommendation] A single field can contain multiple input chips.
+- [recommendation] These chips can be reordered or moved into other fields.
+- [recommendation] Input chips can expand to show more information or options.
+- [recommendation] Input chips can work as custom filter chips.
+- [recommendation] Input and filter chips should still be used in expressive.
+- [recommendation] They are both multi-action, with functionality that can’t be replaced by buttons.
+- [standard] On input chips, the trailing icon is required and must be used to remove the chip.
+- [recommendation] On filter chips, it's optional, and can be used either to open a menu or remove the chip.
+- [standard] Trailing icons must have a 48x48dp target that doesn't interfere with the chip's primary action (select, edit, drag).
+- [standard] The minimum width for multi-action chips is 88dp.
+- [recommendation] Chips can contain a leading icon, logo, or circular image.
+- [recommendation] Leading circular images are larger than leading icons, at 24dp rather than 18dp.
+- [recommendation] Use a system icon to help identify a chip's category.
+- [recommendation] Chip containers can use an elevated configuration if placed on top of an image or dynamic background.
+- [recommendation] If placed directly on the page, use the outlined configuration instead.
+- [standard] Keep labels short.
+- [recommendation] Since chips often scroll horizontally, labels should be 20 characters or fewer to avoid fatigue.
+- [standard] Skip conventional grammar rules, such as articles (find “the” fastest route), to save space.
+- [standard] Keep an 8dp gap between chips, and maintain 48x48dp target sizes.
+- [recommendation] Chips should be used in a set.
+- [recommendation] If space is tight, the set can scroll horizontally, otherwise chips should overflow to the next line.
+- [standard] Chips should truncate when the full label can't fit on screen.
+- [recommendation] Chips can be integrated with other components, like input chips in a text or search field.
+- [standard] The trailing icon is always aligned to the end side of the container.
+- [recommendation] Assist chips represent smart or automated actions that can span multiple apps, such as opening a calendar event from the home screen.
+- [recommendation] They should appear dynamically and contextually in a UI.
+- [recommendation] As they are single-action, they can’t be toggled, and have no selection state.
+- [recommendation] Assist chips can trigger an action or show progress and confirmation.
+- [standard] Adjust text dynamically if the state changes, like Save to Saved.
+- [recommendation] Avoid exceeding 20 characters when possible.
+- [standard] Use a chip to perform an action
+- [standard] Navigate to a chip
+- [standard] Activate a chip
+- [standard] The chip label needs at least 3:1 contrast with the background.
+- [standard] When there are too many chips to fit on one row, provide a way to display them all at once and avoid scrolling.
+- [standard] Reflow method: Use a button as a leading element to reflow the horizontal set.
+- [standard] This should shift down the content below and make room for all chips to show.
+- [standard] Use this option to avoid shifting the position of the content below.
+- [standard] Don't apply density to chips by default — this lowers their targets below the standard 48x48 CSS pixels.
+- [standard] Instead, provide a way to choose a higher density, like selecting a denser layout or changing the theme.
+- [recommendation] To ensure that this density setting can be easily reverted when it's active, keep all the targets to change it at minimum 48x48 CSS pixels each.
+- [standard] The accessibility label for a chip is the chip's label text.
+- [standard] Chips should use a Button role, with the exception of single-select chips, which should use a Radio button role.
+- [recommendation] Single-select chip sets: Only one chip can be selected at a time.
+- [recommendation] Multi-select chip sets: Multiple chips can be selected at once from the group.
+- [standard] They must be focused, and selected, one at a time.
+- [standard] Focus and select the trailing close chip.
+- [standard] Press the Delete key to remove the entire chip.
+- [standard] Material requires that chips use a secondary indicator to show that they are interactive in context, allowing users with low vision and cognitive disabilities to see them.
+- [standard] Add a label before the chip group suggesting interaction, such as Select type
+- [recommendation] Provide interactive page context, such as Filter results, indicating chips can be selected to narrow results
+- [standard] Use the outline color role, instead of outline variant, to ensure a minimum 3:1 contrast
+- [standard] Include an interactive chip label, such as Turn on lights, or leading icon
+
+## Date pickers
+https://m3.material.io/components/date-pickers/overview
+- [recommendation] Date pickers can display past, present, or future dates
+- [recommendation] Follow common patterns, like a calendar view
+- [recommendation] Date pickers let people select a date or range of dates.
+- [recommendation] They should be suitable for the context in which they appear.
+- [recommendation] Docked date pickers allow the selection of a specific date and year.
+- [recommendation] Either form of date entry can be interacted with.
+- [recommendation] Docked date pickers are ideal for navigating dates in both the near future or past and the distant future or past, as they provide multiple ways to select dates.
+- [recommendation] Dates can be added by using a keyboard or by navigating the calendar UI; both options are immediately available when the docked date picker is accessed.
+- [recommendation] Month selection can be navigated with the corresponding back and next arrows or by tapping the dropdown menu.
+- [recommendation] Year selection can be navigated with the corresponding back and next arrows or by tapping the dropdown menu.
+- [standard] Don’t use a modal date picker to prompt for dates in the distant past or future, such as a date of birth.
+- [recommendation] In these cases, use a modal input picker or a docked date picker instead.
+- [recommendation] To select a range of dates, tap the start and end dates on the calendar
+- [recommendation] Modal date inputs allow the manual entry of dates using the numbers on a keyboard.
+- [recommendation] People can input a date or a range of dates in a dialog.
+- [recommendation] You can swap between the modal date picker and modal date input using the edit or calendar icon.
+- [recommendation] On compact breakpoints, such as mobile, a full-screen modal date picker is recommended to increase readability and touch target size.
+- [recommendation] It can cover the entire screen.
+- [recommendation] The docked date picker works best for medium and expanded breakpoints.
+- [recommendation] A person can interact with either form of date entry.
+- [recommendation] Docked date pickers are ideal for navigating dates in both the near future or past, and in the distant future or past, as they provide multiple ways to select dates.
+- [recommendation] Like other kinds of dialogs, modal date pickers use an enter and exit transition pattern to appear on the screen.
+- [recommendation] To exit a date picker, the input can either be confirmed (OK) or dismissed (Cancel).
+- [standard] The sizing of the docked and modal date picker components don’t scale responsively to different breakpoints.
+- [standard] Enter dates manually by inputting text, without using the picker
+- [standard] Use multiple input methods, making it accessible to those using assistive technology
+- [recommendation] On the docked date picker, the text field can be used for input.
+- [standard] On the modal date picker, the date input option should be available using the edit icon.
+- [standard] Interactive targets for all elements meet Material's 48x48dp minimum touch target requirement.
+- [standard] This improves efficiency for a screen reader and other keyboard users, as it makes interaction with the date picker optional and reduces the amount of key presses required to input a date.
+- [standard] Don't automatically format the date by adding slashes or other special characters while the user is typing (also known as input masks).
+- [standard] This can cause confusion for people using screen readers because it changes what they typed.
+- [standard] If it's not needed for your use case, remove the Clear button from the screen to reduce the number of tab stops for keyboard users.
+- [standard] Ensure keyboard shortcuts are readily available for keyboard and screen reader users by providing the shortcut key in the tooltip.
+- [standard] It should be included in the hint description to be read out by the screen reader.
+- [standard] As shown here, the previous year button is interactive and can therefore be focused via the keyboard.
+- [standard] Truncating labels isn't ideal, but tooltips allow the full text to be shown on hover or keyboard focus.
+- [standard] Dates should have contrast of at least 4.5:1 between the link text colors and the background.
+- [standard] The text field's accessibility label should clearly state the purpose of the input (for example, event date or reservation date) and should match the placeholder text when the field is empty.
+- [standard] The helper text (below the text field) should specify the date format (for example, MM/DD/YYYY or YYYY/MM/DD) and act as a description for the text field.
+- [recommendation] The default helper text is "MM/DD/YYYY," but this can be customized.
+- [standard] | A11y label
+- [standard] | Previous / next month and year | “{label}” | Button
+- [standard] | Month and year dropdowns | “{label}” | Button
+- [standard] To support screen reader users, labels are used to enumerate the complete date.
+- [standard] This allows screen reader users to hear the full context of "Monday, August 17” instead of just part of the date.
+
+## Dialogs
+https://m3.material.io/components/dialogs/overview
+- [standard] Use dialogs to make sure users act on information
+- [recommendation] Should be dedicated to completing a single task
+- [recommendation] Can also display information relevant to the task
+- [recommendation] A dialog is a modal window that appears in front of app content to provide critical information or ask for a decision.
+- [standard] Dialogs disable all app functionality when they appear, and remain on screen until confirmed, dismissed, or a required action has been taken.
+- [recommendation] Dialogs are purposefully interruptive, so they should be used sparingly.
+- [recommendation] A less disruptive alternative is to use a dropdown menu, which provides options without interrupting a user’s experience.
+- [standard] Choose the right component based on the importance of the message.
+- [recommendation] This component messaging strategy helps avoid overusing dialogs.
+- [recommendation] | Snackbar | Low importance | Optional: Snackbars may not have a button, and can disappear automatically
+- [standard] | Dialog | High importance | Required: Dialogs block the main content until an action is confirmed
+- [recommendation] A dialog’s purpose should be communicated by its headline and buttons or actionable items.
+- [recommendation] Avoid apologies (“Sorry for the interruption”), alarm (“Warning!”), or ambiguity (“Are you sure?”)
+- [standard] Headlines should always be succinct.
+- [recommendation] They can wrap to a second line if necessary, and be truncated.
+- [recommendation] In full-screen dialogs, long headlines or headlines of variable lengths (such as translations), can be placed in the content area instead of the app bar.
+- [recommendation] Dialog actions are most often represented as buttons and allow users to confirm, dismiss, or acknowledge something.
+- [standard] The confirmation button is always closest to the edge.
+- [standard] Dialogs should contain a maximum of two actions.
+- [standard] If a single action is provided, it must be an acknowledgement action
+- [standard] If two actions are provided, one must be a confirming action, and the other a dismissing action
+- [recommendation] Providing a third action, such as Learn more, is not recommended as it navigates the user away from the dialog, leaving the dialog task unfinished.
+- [recommendation] Rather than adding a third action, an inline expansion can display more information.
+- [recommendation] If more extensive information is needed, provide it prior to entering the dialog.
+- [recommendation] Common use cases for basic dialogs include alerts, quick selection, and confirmation.
+- [recommendation] Basic dialogs most often appear as alerts or lists, but can have a variety of layouts and component combinations, including lists, date pickers, and time pickers.
+- [standard] Full-screen dialogs fill the entire screen, containing actions that require a series of tasks to complete.
+- [standard] Because they take up the entire screen, full-screen dialogs are the only dialogs over which other dialogs can appear.
+- [recommendation] Use a container transform pattern to transition a FAB into a full-screen dialog.
+- [recommendation] When a full-screen dialog is closed without being saved, a basic dialog appears in front of it to confirm selections should be discarded without saving changes.
+- [standard] Dialogs that include components which require keyboard input, such as form fields
+- [standard] Full-screen dialogs are for compact breakpoints only, like mobile devices.
+- [recommendation] For medium and expanded breakpoints, use a basic dialog.
+- [recommendation] To save a selection in a full-screen dialog, use Save.
+- [recommendation] The close icon or dismissive action, such as Cancel or Back, should close the dialog.
+- [recommendation] The confirmation action should be clear about what happens next, like Send or Create.
+- [recommendation] Avoid using vague terms like Done, OK, or Close.
+- [standard] Only trigger an additional basic dialog if the action fails.
+- [standard] Don’t disable the confirmation button.
+- [recommendation] When someone dismisses a full-screen dialog, a basic dialog should appear to confirm that they want to discard the unsaved changes.
+- [standard] Errors about the dialog fields should always appear inline where they occur.
+- [standard] Some components like text fields have built-in error messaging, while others like checkboxes and radio buttons need error messages to be added next to the fields.
+- [recommendation] General errors such as network issues preventing saving or submitting should appear in a basic dialog when the confirming action fails.
+- [recommendation] Error messages should clearly but briefly explain the source of the error and how to fix it.
+- [recommendation] Show all errors on the page at once so people can fix everything before trying again.
+- [standard] They cover the screen and don’t appear as a floating modal window.
+- [standard] Because full-screen dialogs can only be completed, dismissed, or closed, the close “X” icon button should be the only navigation option in the app bar.
+- [recommendation] Dialogs can swap variants as the breakpoint changes.
+- [recommendation] Their position can be overridden to provide a more ergonomic experience.
+- [recommendation] Basic dialogs can be custom-positioned anywhere on larger screens, respecting margins to prevent edge collision.
+- [recommendation] They should be used sparingly, as not every choice or setting warrants interruption.
+- [recommendation] Dialogs use an enter and exit transition pattern to appear on screen.
+- [recommendation] Most dialog content should avoid scrolling.
+- [standard] Even when scrolling is required, the dialog title is pinned at the top, with buttons pinned at the bottom.
+- [standard] Dialogs don’t scroll with elements outside of the dialog, such as the background.
+- [standard] Open and close a dialog
+- [standard] Provide and submit other inputs if the dialog is interactive, such as a text field or selectable list
+- [standard] Scroll the dialog to access all of its contents if that content extends beyond the container of the dialog
+- [standard] This means they appear in front of app content and disrupt the flow of content for people who may, for example, be using a screen reader to navigate the page.
+- [standard] As such, dialogs should be used sparingly and only to provide critical information.
+- [standard] Less critical information should be presented in a non-blocking way within the flow of app content.
+- [standard] Avoid excessive text wrapping or truncation by choosing concise strings.
+- [standard] On Android, headlines should be kept concise enough to fit within four lines after the text size is increased to 200%.
+- [standard] If a headline exceeds this limit and gets truncated, provide an alternative way to access the full content in a single tap.
+- [standard] Because dialogs can contain various elements within them, refer to the relevant accessibility guidelines for each element.
+- [standard] When a dialog appears, focus should automatically land on the first interactive element within the dialog.
+- [standard] The accessibility label for a dialog is typically the same as the dialog’s title or headline.
+- [standard] On web, basic dialogs should have the alert dialog role.
+- [standard] Components contained within the dialog, such as buttons, should be labeled according to the guidelines specific to those components.
+
+## Divider
+https://m3.material.io/components/divider/overview
+- [standard] Only use dividers if items can’t be grouped with open space
+- [recommendation] Use dividers to group things, not separate individual items
+- [recommendation] They can also be used to imply nested parent and child relationships.
+- [recommendation] Use full-width dividers to separate larger sections of unrelated content.
+- [recommendation] They can be used directly on a surface or inside other components like cards or lists.
+- [recommendation] Full-width dividers can also separate interactive areas from non-interactive areas.
+- [recommendation] Use inset dividers to separate related content within a section.
+- [standard] If dividers are used both ways in a UI, they must reinforce the hierarchy of information within different sections.
+- [recommendation] To separate a different kind of content, use a full-width divider
+- [recommendation] To separate nested content items, use inset dividers
+- [standard] List items with repetitive formats may not require an inset divider.
+- [standard] Using only the margin between items is acceptable.
+- [recommendation] A vertical divider can be used to arrange content on a larger screen, such as separating paragraph text from video or imagery media.
+
+## Extended FABs
+https://m3.material.io/components/extended-fab/overview
+- [recommendation] Use for the most common or important action on a screen
+- [recommendation] Use instead of FAB when label text is needed to understand action
+- [recommendation] The baseline extended FAB is no longer recommended and should be replaced with the small extended FAB.
+- [recommendation] Surface and FABs are also no longer recommended.
+- [recommendation] No longer recommended
+- [standard] Use an extended FAB on screens with long, scrolling views that require persistent access to an action, such as a checkout screen.
+- [recommendation] Use it when label text helps understand the main action, or to add further emphasis to the button.
+- [recommendation] The extended FAB can provide more emphasis and clarity to a product’s primary action.
+- [recommendation] Since it has room for both a text label and icon, the extended FAB can be effective where an icon alone is ambiguous.
+- [recommendation] However, the relationship between an extended FAB's icon and label should be clear.
+- [standard] Like the regular FAB, only one extended FAB should be used per screen.
+- [standard] If additional high-level actions are required, consider adding more buttons elsewhere on the page.
+- [recommendation] Instead, use filled buttons for a similar level of emphasis.
+- [standard] Choose an appropriately-sized extended FAB to add the right amount of emphasis for an action.
+- [recommendation] In compact windows with one prominent action, the large extended FAB can be appropriate.
+- [recommendation] In larger breakpoints, use a medium or large extended FAB.
+- [recommendation] An extended FAB's icon should intuitively represent its action.
+- [recommendation] The extended FAB’s label should clearly describe its action.
+- [recommendation] Use 1–2 words at most.
+- [standard] Keep in mind that localization may increase the amount of characters and width of the extended FAB.
+- [recommendation] Avoid putting other floating components, like the floating toolbar, on screen with the extended FAB.
+- [recommendation] The FAB and extended FAB can transform into each other depending on available space and layout.
+- [recommendation] When the rail is expanded, the FAB can transform into an extended FAB.
+- [recommendation] Extended FABs should mirror their elements in right-to-left (RTL) languages.
+- [recommendation] In compact and medium breakpoints, the extended FAB should be placed at the bottom of the screen, either center-aligned or aligned to the trailing edge of the window.
+- [recommendation] The extended FAB surface expands when appearing on screen using an enter and exit transition pattern.
+- [recommendation] The extended FAB can expand and adapt to any shape using a container transform transition pattern.
+- [recommendation] The extended FAB can transform into a FAB on scroll to temporarily take up less space on screen.
+- [recommendation] The extended FAB can transform into a FAB when scrolling down, and back to an extended FAB when scrolling up.
+- [recommendation] FAB text label fades in
+- [standard] Navigate to and activate the extended FAB
+- [recommendation] To make it easier for users of screen readers to reach a primary action such as an extended FAB, consider placing the action in the upper left region of large web screens, like in an expanded navigation rail.
+- [recommendation] In smaller windows, the best place for the extended FAB is the lower right corner of a screen.
+- [standard] Ensure the extended FAB is prioritized in the overall focus order to create an efficient experience for people who navigate UIs with assistive tech.
+- [standard] On mobile, the focus order may start with the app bar, move to the navigation bar, and then skip past any other content on the page to land on the extended FAB.
+- [standard] When using an extended FAB, both the visible label and icon should be treated as one focusable element.
+- [standard] The extended FAB doesn’t need a tooltip because it already has a visible label.
+- [standard] To ensure the action is clear, use consistent icons and text labels, such as a Compose icon with a Compose text label.
+- [standard] The icon and text label combination should have one distinct purpose.
+- [standard] The accessibility label must include the same first word as the visible label.
+
+## FAB menu
+https://m3.material.io/components/fab-menu/overview
+- [recommendation] It should replace the speed dial and any usage of stacked small FABs.
+- [standard] It should always appear in the same place as the FAB that opened it.
+- [standard] Don’t open a FAB menu from an extended FAB or any other component.
+- [recommendation] The FAB menu should be aligned to the trailing edge of the window.
+- [recommendation] In right-to-left (RTL) languages, this means the FAB and FAB menu should be aligned to the left edge, and the layout of elements should be mirrored.
+- [recommendation] FAB menus can contain 2–6 items.
+- [recommendation] These should be closely related under a single action, like Share.
+- [recommendation] Avoid grouping unrelated actions in the same FAB menu.
+- [standard] When a FAB is paired with other components, like the floating toolbar or navigation rail, don’t use the FAB menu.
+- [recommendation] Use the color set that best matches the FAB color style.
+- [recommendation] Use the primary FAB menu color set with the primary or primary container FAB color styles.
+- [recommendation] Use the secondary FAB menu color set with the secondary or secondary container FAB color styles.
+- [recommendation] Use the tertiary FAB menu color set with the tertiary or tertiary container FAB color styles.
+- [standard] FAB menu items should always have label text.
+- [standard] The list item should always hug its contents and look consistent.
+- [recommendation] Avoid truncating text or setting fixed widths.
+- [recommendation] All FAB menu elements should be rounded.
+- [recommendation] The FAB menu can open from any sized FAB.
+- [recommendation] Use with a FAB size suitable for the window size class.
+- [recommendation] The FAB menu should remain anchored to the same corner or edge regardless of window size.
+- [recommendation] In large and extra large windows, the FAB and FAB menu margins should increase from 16dp to 24dp.
+- [recommendation] The FAB should transform into the close button of the FAB menu.
+- [recommendation] The menu items should appear using the enter and exit transition.
+- [standard] To ensure accessibility for keyboard users on the web, avoid positioning the FAB menu to completely obscure the focus indicator of an actionable element.
+- [recommendation] When window height is limited, like when viewing phones in horizontal orientation, FAB menu items can scroll.
+- [recommendation] The items should scroll behind the close button.
+- [recommendation] Any FAB menu item can expand and adapt to any shape using a container transform transition pattern.
+- [standard] Navigate and interact with the FAB menu
+- [standard] Ensure focus is correct when navigating through the menu
+- [standard] FAB menu elements meet the minimum target size of 48dp.
+- [standard] When the FAB menu can scroll, make sure the items scroll behind the close button.
+- [standard] The close button should always be easy to access and unobstructed.
+- [standard] When the FAB is selected, the FAB menu opens, and initial focus remains on the close button, which takes the place of the original FAB.
+- [standard] On Android, a FAB menu’s close button should include a state to tell screen readers what action will occur when it's toggled.
+- [standard] Label: Toggle menu
+- [standard] Label: Match the item’s UI text, such as Reply all
+- [standard] Follow the accessibility guidelines for FABs and menus.
+- [standard] The FAB's accessibility label should describe the menu that the FAB will open.
+
+## FABs
+https://m3.material.io/components/floating-action-button/overview
+- [recommendation] Use a FAB for the most common or important action on a screen
+- [standard] Make sure the icon in a FAB is clear and understandable
+- [recommendation] The small FAB is no longer recommended.
+- [recommendation] Small FAB size is no longer recommended
+- [recommendation] Surface color FABs are no longer recommended
+- [recommendation] Use a FAB for the most important action on a screen; it appears in front of all other content.
+- [recommendation] The FAB can be aligned left, center, or right.
+- [recommendation] It can be positioned above the navigation bar, or nested within it.
+- [recommendation] Medium FAB (most recommended)
+- [standard] Choose the FAB size based on the visual hierarchy of your layout.
+- [recommendation] Note: The small FAB is no longer recommended.
+- [recommendation] The FAB is the smallest size, and is best used in compact windows where other actions may be present on screen.
+- [recommendation] The medium FAB is recommended for most situations, and works best in compact and medium windows.
+- [recommendation] Use it for important actions without taking up too much space.
+- [recommendation] A large FAB is useful in any breakpoint when the layout calls for a clear and prominent primary action, but is best suited for expanded and larger breakpoints, where its size helps draw attention.
+- [recommendation] A FAB can transform into an extended FAB on larger screens, or it can transition into a FAB menu when selected.
+- [recommendation] Use a FAB menu when there are many kinds of actions relevant to the FAB.
+- [recommendation] A FAB can trigger an action on the current screen, or it can perform an action that creates a new screen.
+- [standard] The container must have sufficient color contrast with the surface it’s placed on.
+- [recommendation] An icon in a FAB should be clear and understandable.
+- [recommendation] When hovering over a FAB on web products, FABs should display a tooltip with an accompanying icon text label.
+- [recommendation] Use a filled icon instead of an outlined icon.
+- [recommendation] In compact and medium breakpoints, the best place for the FAB is typically the lower right corner of a screen, since it’s easy to reach and is less likely to cover important content.
+- [recommendation] In expanded breakpoints, consider placing the FAB in the upper left corner, like in the navigation rail.
+- [standard] Adjust the size of the FAB based on the context.
+- [recommendation] Use a medium FAB for mobile layouts, and large FAB for tablets and large screens.
+- [recommendation] The icon within it can be animated as well.
+- [recommendation] While FABs should be relevant to screen content, they aren't attached to the surface on which content appears.
+- [recommendation] FABs can morph to launch related actions.
+- [recommendation] When a screen changes its layout, the FAB should disappear and reappear during the transition.
+- [standard] The FAB should only reappear if it's relevant to the new screen.
+- [recommendation] It should reappear in the same position, if possible.
+- [recommendation] The FAB can expand and adapt to any shape using a container transform transition pattern.
+- [recommendation] The FAB can also transition into a FAB menu.
+- [recommendation] FABs remain in place on scroll.
+- [recommendation] Extended FABs can collapse into a FAB on scroll and expand on reaching the bottom of the view.
+- [recommendation] When tabs are present, the FAB should briefly disappear, then reappear when the new content moves into place.
+- [standard] Don't animate the FAB with body content.
+- [standard] Navigate to and activate the FAB
+- [standard] Expand and minimize an extended FAB
+- [standard] Don't disable the FAB.
+- [standard] Ensure the icon has a minimum 3:1 contrast ratio with the container.
+- [standard] Ensure the FAB is prioritized in the overall focus order to create an efficient experience for people who navigate UIs with assistive tech.
+- [standard] On mobile, the focus order may start with the app bar, move to the navigation bar, and then skip past any other content on the page to land on the FAB.
+- [recommendation] Consider displaying a tooltip when the FAB is focused.
+- [recommendation] To make it easier for users of screen readers to reach a primary action such as a FAB on expanded breakpoints, consider placing the FAB in the upper left region.
+- [recommendation] However, it’s critical to test placement options with users to see if the upper left region is the best position in all browser windows.
+- [recommendation] For compact and medium breakpoints, the best place for the FAB is the lower right corner of a screen.
+- [standard] To ensure accessibility for keyboard users on the web, avoid positioning the FAB in a way that completely obscures the focus indicator of an actionable element.
+- [standard] The accessibility label should describe the action that the button is performing, such as Compose a new message.
+
+## Icon buttons
+https://m3.material.io/components/icon-buttons/overview
+- [standard] Icon buttons must use a system icon with a clear meaning
+- [recommendation] In toggle buttons, use the outlined style of an icon for the unselected state, and the filled style for the selected state
+- [recommendation] Use icon buttons to display common actions.
+- [recommendation] Default icon buttons can open other elements, such as a menu or search.
+- [recommendation] Toggle icon buttons can represent binary actions that can be toggled on and off, such as favorite or bookmark.
+- [recommendation] Icon buttons can be placed directly on the background or in most container components, such as cards, app bars, and toolbars.
+- [recommendation] Multiple icon buttons can be placed in a standard button group to add interaction and motion between the buttons when pressed.
+- [recommendation] For the highest emphasis, use the filled style.
+- [recommendation] For the lowest emphasis, use standard.
+- [standard] Use a filled, tonal, or outlined icon button when the button needs more visual separation from the background.
+- [standard] Choose the right style and emphasis for the situation.
+- [standard] Use the filled style for visual impact and key actions that require high emphasis.
+- [recommendation] Avoid overusing the filled style on a screen.
+- [recommendation] Use them sparingly.
+- [recommendation] Use the tonal style as a middle ground between filled and outlined icon buttons.
+- [recommendation] Use the outlined style for medium-emphasis buttons.
+- [recommendation] Use the standard style for low-emphasis buttons, or when placing buttons on a colorful surface.
+- [recommendation] Use size and width to provide emphasis and visual hierarchy in a page with multiple buttons.
+- [recommendation] The main action should be the most visually prominent, whether through color or size, like starting and stopping a timer or playing and pausing a song.
+- [standard] Not all icon buttons will need to emphasize a primary and secondary action.
+- [recommendation] When buttons have a similar importance, they should be the same size.
+- [recommendation] Their meaning should be clear and unambiguous.
+- [recommendation] Default icon buttons should use filled icons.
+- [standard] Toggle buttons should use an outlined icon when unselected, and a filled version of the icon when selected.
+- [recommendation] If semibold doesn’t provide enough visual change, use bold.
+- [standard] This is to ensure that selection is communicated through at least two properties, rather than just color.
+- [standard] The container provides increased contrast and hierarchy in places that need more visual separation from the background or other elements.
+- [recommendation] These buttons should be used for common, easily understandable actions.
+- [standard] Only use a few icon buttons at once.
+- [recommendation] On hover, the icon button displays a tooltip describing its action, rather than the name of the icon itself.
+- [standard] Toggle icon buttons allow a single choice to be selected or deselected, such as adding or removing something from favorites.
+- [recommendation] The icon should become filled to represent selection.
+- [recommendation] If a filled version of the icon doesn't exist, use semibold weight instead.
+- [standard] Navigate to and activate an icon button
+- [standard] When applicable, a tooltip should be available to help describe the icon button's purpose
+- [standard] Ensure the icon has contrast of at least 3:1 with the surface or background.
+- [standard] The accessibility label for icon buttons describes the action the button is executing, such as Add to favorites, Bookmark, or Send message.
+- [recommendation] Groups of similar components can be nested together inside a component, or they can stand alone.
+- [standard] The target size of each icon button should be at least 48dp, even when nested.
+- [standard] Don't apply density to icon buttons by default.
+- [standard] This lowers their targets below the required 48x48 CSS pixels minimum size.
+- [standard] Provide density options that allow people to choose a higher density, such as selecting a denser layout or changing the theme.
+- [standard] Controls for adjusting density must maintain a target size of at least 48x48 CSS pixels.
+- [standard] On web, icon buttons should display a tooltip with an accessibility label.
+
+## Lists
+https://m3.material.io/components/lists/overview
+- [recommendation] Use lists to help people find a specific item and act on it
+- [standard] Keep items short and easy to scan
+- [standard] Choose between standard and segmented styles
+- [recommendation] Lists have a new segmented visual style, improved selection treatment, and support for slots.
+- [recommendation] Recommended for new designs
+- [recommendation] List items can contain multiple actions at once, like selection, icon buttons, overflow menus, and more.
+- [recommendation] Use lists for communicating or selecting discrete items, such as choosing from a set of colors.
+- [recommendation] A list should be easy to scan.
+- [recommendation] Any element can be used to anchor and align list item content.
+- [recommendation] Place supporting visuals and primary text in the same position in each list item.
+- [standard] Don’t vary the position of elements within a list.
+- [standard] Label text only
+- [recommendation] A list item can contain a single line of label text.
+- [recommendation] If the text doesn’t fit on one line, it can wrap or be truncated.
+- [recommendation] Label text with supporting text
+- [recommendation] A list item can include supporting text below the label text.
+- [recommendation] Both the label and supporting text can wrap or be truncated.
+- [recommendation] When a list item features an image, consider customizing the container color to use a content-based color scheme.
+- [recommendation] This should be applied to either the enabled state or for an interaction.
+- [standard] Keep label text brief.
+- [recommendation] Limit supporting text to one to three lines
+- [recommendation] A leading icon should provide a quick visual cue that relates to the item's label text, helping people scan the list.
+- [recommendation] To add a trailing action, use an icon button instead.
+- [recommendation] Use selection controls to let people select an item or turn a setting on or off.
+- [recommendation] List items can contain a leading avatar, image, or video.
+- [recommendation] Leading video thumbnails can open a video player or even play within the list.
+- [recommendation] List items can include images in circular or expressive shapes to represent a person or entity.
+- [recommendation] Use square or rectangular images for other content, such as products or videos.
+- [recommendation] Use size and color to draw attention to the most important aspect of the list item, usually the primary action area or key content.
+- [recommendation] Trailing text can provide additional meta-information about a list item, such as a price, count, or other details.
+- [recommendation] Use checkboxes to select multiple items
+- [recommendation] Use switches to toggle settings on or off
+- [recommendation] Use radio buttons to select a single item
+- [recommendation] Use gaps for contained lists.
+- [standard] Limit dividers to uncontained or complex lists, only when a stronger visual separation is necessary.
+- [recommendation] In fluid layouts, avoid excessively long lines of text when expanding containers and text-heavy components.
+- [recommendation] The ideal line length for text is typically between 40 to 60 characters, but large-screen devices can accommodate up to 120 characters per line.
+- [recommendation] If a line of text is close to 120 characters in length, consider increasing the line height to improve readability .
+- [recommendation] A list with a compact breakpoint can become part of a two-column layout at an expanded breakpoint, adjusting the amount of information shown in each list item.
+- [recommendation] Lists can change their layout to adapt to different breakpoints.
+- [recommendation] Other components, like cards and carousels, use the same elements but take up more space.
+- [recommendation] At larger breakpoints, consider swapping a list to a component with a similar purpose to take advantage of available space.
+- [recommendation] Lists should extend edge-to-edge in compact windows.
+- [recommendation] Selecting a list item should open a page with the details.
+- [recommendation] Medium and expanded breakpoints, such as tablet and desktop screens, can display primary and secondary content in the same view.
+- [recommendation] At a larger breakpoint, a list may transform into a carousel.
+- [recommendation] Lists can also show more or less content as they scale up and down in size.
+- [recommendation] Lists can feature a single-selection component such as a radio button.
+- [standard] Don’t support multi-actions
+- [recommendation] Can’t have secondary nested actions
+- [recommendation] Shouldn’t use checkboxes
+- [recommendation] Multi-select lists allow for multiple list items to be toggled on.
+- [recommendation] Shouldn’t use radio buttons
+- [recommendation] Can’t be toggled into a persistent selected state
+- [recommendation] Multi-action lists can support multiple nested actions within a list item.
+- [recommendation] The primary action should take up the majority of the space in the leading and content positions.
+- [recommendation] Place secondary actions, like a bookmark or menu, in the trailing position.
+- [recommendation] Limit trailing actions to two or three.
+- [recommendation] Non-interactive lists can organize information in a scannable way.
+- [standard] They don’t perform any actions and can’t be selected.
+- [recommendation] List items containing other list items can expand and collapse in a folder-like manner, to reveal or hide content.
+- [recommendation] Tapping a list item expands it vertically across the entire screen using a container transform transition pattern.
+- [recommendation] On Android, list items can reveal buttons on swipe.
+- [recommendation] Use a mix of button styles for visual interest and hierarchy.
+- [standard] The primary action must be the final end-aligned option.
+- [recommendation] Swipeable list items should include alternative ways to access hidden actions, such as a more icon.
+- [standard] Navigate to a list item
+- [standard] Select a list item
+- [standard] To make selected items clear for everyone, don't rely on color as the only visual cue.
+- [recommendation] When a person tabs to a single-action list, a focus indicator appears, providing a visual cue that the first list item is now focused and action can be taken.
+- [recommendation] List items that can be swiped should include alternative ways to access hidden actions, such as a more icon.
+- [standard] The first element in a list should always receive focus, unless the list has a selected element.
+- [standard] In that case, focus should go to the selected list item instead.
+- [standard] After an element is focused, a person should be able to navigate within the list using arrow keys.
+- [standard] All list items must be able to be activated using the Space or Enter key.
+- [standard] Multi-action list items contain a primary action and at least one secondary action.
+- [standard] The list item as a whole isn't selectable; only the individual actions are.
+- [standard] Move between between all focusable elements in the list using the arrow keys
+- [standard] Activate a focused element using Space or Enter
+- [standard] | To select a list item not yet selected
+- [standard] The accessibility label for a list item is typically the same as the label text and supporting text.
+- [standard] | Aria label
+- [standard] | Container label: Should describe selection type
+- [standard] List item: Should match the visible label text
+- [standard] | List item: Should match the visible label text
+- [recommendation] On web, a list container’s accessibility label describes the type of selection that can be made, and the role is List box.
+- [standard] If a list isn't selectable, the label text is read out without a role.
+
+## Loading indicator
+https://m3.material.io/components/loading-indicator/overview
+- [recommendation] Recommended as a replacement for indeterminate circular progress indicators
+- [standard] Always reflect an ongoing process and are never simply decorative
+- [recommendation] It should replace most uses of the indeterminate circular progress indicator.
+- [recommendation] Can be contained or uncontained
+- [recommendation] Use shape and motion to capture attention
+- [recommendation] Can scale in size
+- [recommendation] Loading indicators use animation to grab attention, mitigate perceived latency, and indicate that an activity is in progress.
+- [recommendation] They should be used when progress isn’t detectable, or when it’s not necessary to indicate how long an activity will take.
+- [standard] Choose a loading or progress indicator that corresponds to the expected wait time and type of process.
+- [recommendation] If the wait is very long, consider allowing users to navigate away from the page while the process finishes up.
+- [recommendation] When a process can transition from indeterminate (unknown progress) to determinate (known remaining progress), transition between the corresponding progress indicators.
+- [standard] Don’t transition a loading indicator into a progress indicator.
+- [recommendation] When the container is visible, the active indicator should change color from primary to on-primary-container.
+- [recommendation] The container should be visible when the loading indicator is placed over other content.
+- [recommendation] The container should be used with pull-to-refresh behavior.
+- [recommendation] While loading a page or container, the loading indicator should be centered on the element.
+- [recommendation] When loading more items on a page with existing content, place the loading indicator in the empty space where the new content will appear.
+- [recommendation] Avoid overlapping existing content.
+- [recommendation] Loading indicators can be placed within other components, such as buttons, to indicate that the action is ongoing, such as validating a form or checking for updates.
+- [recommendation] It should be between 24dp to 240dp, depending on the placement and the breakpoint.
+- [standard] Avoid exceeding the minimum and maximum sizes.
+- [recommendation] As the pane or window size grows, consider scaling the loading indicator as well, so it remains proportional in size to the empty space around it.
+- [standard] The loading indicator is used in pull-to-refresh on Jetpack Compose only.
+- [recommendation] It’s best to use pull-to-refresh with dynamic content that can have frequent updates, where people have a high chance of seeing new content after refreshing.
+- [standard] To ensure intentional usage of the pull-to-refresh gesture, the loading indicator must pass a threshold before the app will refresh.
+- [standard] Navigate to the loading indicator
+- [standard] The active indicator, which displays progress, provides visual contrast of at least 3:1 against most container and surface colors.
+- [standard] The indicator itself must have 3:1 contrast with the background, but the container does not.
+- [standard] When integrated into another component, such as a button, make sure that the active indicator provides a visual contrast of at least 3:1 against the other component.
+- [standard] Pull-to-refresh interactions can’t be accessible by just swiping.
+- [standard] Provide an alternate way to refresh the content with a single pointer, such as placing a refresh button in a menu or directly alongside the content.
+- [standard] Since the loading indicator is a visual cue, it needs an accessibility label to assist people who can't rely on visuals.
+- [standard] It should use the progress bar accessibility role.
+- [standard] Write a label describing the purpose of the loading indicator, such as loading news article or refreshing page.
+
+## Menus
+https://m3.material.io/components/menus/overview
+- [recommendation] Use a menu to show a temporary set of actions.
+- [recommendation] To show actions on screen at all times, use a toolbar instead
+- [recommendation] Menus can open from many components, including icon buttons, split buttons, and text fields
+- [recommendation] Context menus provide actions for a specific element, like an image or highlighted text, and usually open with a secondary click
+- [recommendation] Gaps can be used for a more flexible layout on Android.
+- [recommendation] Added vertical menus, recommended for new designs
+- [recommendation] To show actions on screen at all times, use a toolbar instead.
+- [recommendation] Vibrant menus are more prominent, and should be used sparingly.
+- [standard] Select menus
+- [recommendation] Vertical menu items can be grouped by adding a divider or small gap.
+- [recommendation] Use groups to bundle similar actions together.
+- [recommendation] Context menus provide a list of additional actions a person can take on an item.
+- [recommendation] Menu items can include label text, leading icons, trailing icons, and keyboard commands.
+- [standard] When a menu item can only be used under specific conditions, it should appear disabled rather than be removed.
+- [recommendation] Gaps and dividers can be used to separate and group menu items.
+- [recommendation] Use a gap to visually divide menu items into distinct groups.
+- [recommendation] Avoid changing the size of the gap
+- [recommendation] Limit the number of gaps in a menu to one or two
+- [standard] Don’t use gaps in scrollable menus
+- [recommendation] On web, use a divider to separate menu items.
+- [recommendation] Menus have custom slots that support more flexible item layouts.
+- [standard] Make sure the menu remains accessible
+- [standard] Elements must follow the rules and interaction patterns of the menu component
+- [standard] Keep the same menu item padding
+- [recommendation] Targets should be 48x48dp or larger
+- [standard] Don't add buttons, switches, or other direct actions into the menu item.
+- [standard] Nested elements should only perform one action.
+- [recommendation] Adding multiple actions can break keyboard navigation and screen reader functionality.
+- [standard] More on required accessibility guidelines
+- [recommendation] If a menu is in a position to be cut off, it should automatically reposition to appear to the left, right, or above the element that generates it.
+- [recommendation] Submenus should open next to the parent menu item without overlapping it.
+- [recommendation] Submenus are best used on large screens where there's space.
+- [recommendation] Consider adapting menus into bottom sheets on small screens.
+- [recommendation] On larger screens, menus can also display more items, and can use submenus to organize complex sets of options.
+- [recommendation] A menu can appear when a person interacts with an element on the page, like a button, text field, filter chip, or highlighted text.
+- [recommendation] If opened at the top of the screen, it expands downwards to avoid being cropped.
+- [recommendation] Menus use an enter and exit transition.
+- [recommendation] In dense products, such as on desktop, menus can open instantly to reduce motion.
+- [recommendation] A menu can be paired with a text field to help people choose the right option.
+- [recommendation] Menus can scroll when all menu items can’t display at once.
+- [standard] Don’t use gaps if a menu scrolls; this is currently unsupported.
+- [recommendation] When a menu is opened, the corresponding button or icon button should remain the same visually, with the addition of a pressed state.
+- [recommendation] This should happen even when opening from a keyboard shortcut.
+- [recommendation] Single-select menus can have one item selected at a time.
+- [recommendation] Multi-select menus can have many selected items.
+- [standard] On web only, density levels control the spacing between elements.
+- [standard] Navigate to, open, and close a menu
+- [standard] Navigate between and select menu items
+- [standard] It's recommended to include another visual cue, like a checkmark
+- [standard] When a menu opens, focus should be placed on the first menu item.
+- [standard] This allows people using a keyboard or other assistive technologies to begin navigating the menu immediately.
+- [standard] Using the system back button
+- [standard] Disabled menu items can receive focus but aren't selectable.
+- [standard] Dividers and gaps can't receive focus.
+- [standard] The accessibility label should be the same as the menu item text.
+- [standard] | A11y label
+- [standard] For menu items with text and an icon, the icon’s accessibility label should be marked as decorative to avoid redundant verbalizations.
+
+## Navigation bar
+https://m3.material.io/components/navigation-bar/overview
+- [recommendation] Use navigation bars in compact or medium breakpoints
+- [recommendation] Can contain 3-5 destinations of equal importance
+- [standard] Destinations don't change.
+- [recommendation] They should be consistent across app screens.
+- [recommendation] Baseline navigation bar is no longer recommended
+- [recommendation] Can be used in medium breakpoints with horizontal navigation items
+- [recommendation] Active label changed from on-surface-variant to secondary
+- [recommendation] Navigation bars provide access to three to five destinations.
+- [recommendation] Each destination is represented by an icon and label text.
+- [standard] One navigation destination is always active.
+- [standard] Mobile or tablet only
+- [recommendation] The navigation items can be vertical or horizontal.
+- [recommendation] Use vertical items in compact windows, like mobile
+- [recommendation] Use horizontal items in medium windows, like tablets
+- [standard] For products with more than five navigation items, don’t use a navigation bar; the elements may collide and there likely won’t be enough space for translated text.
+- [recommendation] Instead, consider using tabs to organize similar content within a page, or hide the navigation behind a menu icon using a modal expanded navigation rail.
+- [standard] The container should always be placed at the bottom of the product and span the full length of the window.
+- [recommendation] The container has a color fill to provide separation from other content.
+- [recommendation] Navigation items hold all elements for each destination: the icon, label text, and active indicator.
+- [recommendation] They can be vertical, with the text below the icon and indicator, or horizontal, with the icon and text beside each other inside the indicator.
+- [recommendation] Vertical items are best in compact windows, and horizontal items are best in medium windows.
+- [standard] Navigation rail items must use icons that symbolize the content of their page.
+- [recommendation] Use a filled icon for the active destination and outlined icons for inactive destinations.
+- [recommendation] If an icon doesn’t have a filled version, apply semibold weight to the icon instead.
+- [standard] Active and inactive icons must have a minimum 3:1 contrast ratio with the container.
+- [recommendation] The label text should be a short, meaningful description of each navigation destination and another way for people to understand an icon’s meaning.
+- [standard] All navigation items require a label text.
+- [recommendation] It should be 1-2 words.
+- [recommendation] Navigation bars can display badges in the upper right corners of the destination icon.
+- [recommendation] Badges can contain dynamic information, such as the number of new messages.
+- [standard] Nav bars are always placed at the bottom of the window.
+- [recommendation] Navigation bars can be temporarily covered by dialogs, bottom sheets, navigation drawers, the on-screen keyboard, or other elements needed to complete a flow.
+- [recommendation] They should not be permanently obstructed on any screen.
+- [standard] Only use navigation bars for compact and medium breakpoints.
+- [recommendation] Compact: For narrow windows, use a navigation bar or modal navigation rail.
+- [recommendation] Medium: Use a navigation bar or navigation rail.
+- [recommendation] Expanded and extra-large: Use a navigation rail instead.
+- [recommendation] In medium breakpoints, use horizontal nav items to better use available space.
+- [recommendation] Horizontal nav items should remain centered with the same padding at each breakpoint.
+- [recommendation] When selecting a navigation bar item not currently selected, the product navigates to that destination’s screen using a top level transition pattern.
+- [recommendation] It can either remember where you left off, or reset to the default view.
+- [recommendation] Choose the behavior that best suits the product and user needs.
+- [recommendation] Re-selecting the currently active destination should reset the scroll position to the top of the page.
+- [standard] Don't swipe between destinations
+- [standard] Swipe behavior should be reserved for related items, such as cards in a carousel, or actions such as archiving a list item.
+- [recommendation] Upon scroll, the navigation bar can appear or disappear.
+- [standard] Don’t hide the navigation bar on scroll when a screen reader is active.
+- [standard] The active indicator animation should only apply on one axis to better represent a flat, shared plane.
+- [recommendation] When a destination is tapped, the destination screens use a top level transition pattern.
+- [standard] Move between navigation destinations
+- [standard] Select a particular navigation destination from a set
+- [standard] Get appropriate feedback based on input type
+- [standard] When a navigation item is tapped, the active indicator appears in place, providing feedback that it’s selected
+- [standard] When someone sets their device to show a larger text size, the navigation bar should grow vertically to accommodate larger labels while retaining the default padding.
+- [standard] To remain accessible, ensure the full label is always visible on-screen at up to 2x text sizing.
+- [standard] Beyond this size, text can truncate.
+- [standard] Use a filled icon with a bold label for selected destinations.
+- [standard] For unselected destinations use an outlined icon with a medium label.
+- [standard] If an icon doesn’t have a filled style, use a thicker or heavier version of the icon instead.
+- [standard] The accessibility label for a navigation item is typically the same as the destination name.
+- [standard] When the visible UI text is ambiguous, accessibility labels need to be more descriptive.
+- [standard] Note: On Android Views (MDC-Android), a more descriptive accessibility label is not available and the role is not announced.
+
+## Navigation drawer
+https://m3.material.io/components/navigation-drawer/overview
+- [recommendation] The navigation drawer is no longer recommended in the Material 3 Expressive update.
+- [recommendation] For those who have updated, use an expanded navigation rail, which has mostly the same functionality of the navigation drawer and adapts better across breakpoints.
+- [recommendation] Use standard navigation drawers in expanded, large, and extra-large breakpoints
+- [recommendation] Use modal navigation drawers in compact and medium breakpoints
+- [recommendation] Can be open or closed by default
+- [recommendation] The navigation drawer is no longer recommended.
+- [recommendation] Use the expanded navigation rail instead.
+- [recommendation] Navigation drawers provide access to destinations and app functionality, such as switching accounts.
+- [recommendation] They can either be permanently on-screen or opened and closed by a navigation menu icon.
+- [standard] One navigation destination is always active.
+- [recommendation] Avoid using a navigation drawer with other primary navigation components, such as a navigation bar.
+- [recommendation] Standard navigation drawers provide access to drawer destinations and app content for layouts in expanded, large, and extra-large breakpoints.
+- [recommendation] Standard drawers can be permanently visible (best for frequently switching destinations) or opened and closed by tapping a menu icon (best for focusing more on screen content).
+- [recommendation] In medium and compact breakpoints, use modal drawers instead.
+- [standard] Modal navigation drawers use a scrim to block interaction with the rest of an app’s content, and don’t affect the screen’s layout grid.
+- [recommendation] Modal navigation drawers can be used in any breakpoint, but are primarily used in compact and medium sizes where space is limited or prioritized for app content.
+- [recommendation] They can be swapped with standard drawers on expanded, large, and extra-large breakpoints.
+- [standard] Modal navigation drawers are always opened by an action outside of the drawer, such as clicking a navigation menu icon in a navigation rail.
+- [recommendation] Modal drawers can be dismissed by tapping the scrim or swiping the drawer toward its anchoring screen edge.
+- [recommendation] They can also include headers, subheads, and dividers to organize longer lists.
+- [standard] Navigation drawers that open from the side are always placed on the start edge of the screen, on the left for left-to-right (LTR) languages, and on the right for right-to-left (RTL) languages.
+- [recommendation] Dividers can be used to separate groups of destinations within the navigation drawer.
+- [recommendation] Each item describes its destination using label text and an optional icon.
+- [recommendation] Label text should be clear and short enough that it isn’t cut off by the sheet.
+- [recommendation] Icons can supplement labels as indicators of a destination.
+- [standard] When used, they should always be placed before text.
+- [recommendation] Other app components and content should reference these icons.
+- [recommendation] Short subhead section labels can help group related destinations in the navigation drawer.
+- [recommendation] Modal navigation drawers use a scrim to block interaction with the rest of the app.
+- [recommendation] The scrim is placed directly behind the drawer’s sheet and can be tapped or clicked to dismiss the drawer.
+- [recommendation] A product’s navigation component should change to suit the breakpoint and form factor of the screen.
+- [recommendation] Modal navigation drawers can be used at any breakpoint but are most common in compact and medium breakpoints.
+- [recommendation] Standard navigation drawers are best for expanded, large, and extra-large breakpoints.
+- [recommendation] Use a transition when swapping components.
+- [recommendation] Use modal navigation drawers in compact breakpoints.
+- [standard] On web, when the screen size is smaller than 320 CSS pixels, swap the navigation drawer for a navigation bar to ensure accessibility.
+- [recommendation] Use a modal navigation drawer alone or with a navigation rail on medium and expanded breakpoints.
+- [recommendation] When a navigation rail and modal navigation drawer are used together, the drawer can repeat destinations in the navigation rail as long as the drawer offers enough visual separation between levels of the navigation hierarchy.
+- [recommendation] A standard navigation drawer can be used in single pane layouts in expanded breakpoints.
+- [recommendation] For web experiences on laptop and desktop devices, use either a standard navigation drawer, or a navigation rail that transitions into a modal navigation drawer.
+- [recommendation] Navigation drawers can be vertically scrolled, independent of the rest of the screen’s content and UI.
+- [recommendation] If the list of navigation destinations is longer than the height of the drawer, the drawer’s contents can be scrolled within the drawer.
+- [recommendation] Dismissible standard drawers can be used for layouts that prioritize content (such as a photo gallery) or for apps where users are unlikely to switch destinations often.
+- [recommendation] They should use a visible navigation menu icon to open and close the drawer.
+- [recommendation] Permanently visible standard drawers allow quick navigation between unrelated destinations.
+- [recommendation] They can’t be closed or dismissed by the user.
+- [standard] For those who have updated, use an expanded navigation rail, which has mostly the same functionality of the navigation drawer and adapts better across window size classes.
+- [standard] Move between navigation destinations with assistive technology
+- [standard] Select a particular navigation destination from a set
+- [standard] Get appropriate feedback based on input type
+- [standard] When a navigation item is tapped, the active indicator appears in place, providing feedback to the user that it is selected
+- [recommendation] The modal navigation drawer can be dismissed by selecting the scrim that covers the rest of the screen.
+- [standard] Use a filled icon for the selected destination to differentiate from the outlined icons of non-selected destinations.
+- [standard] The accessibility label for a navigation item is typically the same as the destination name.
+- [standard] For Android Views (MDC-Android), a more descriptive accessibility label is not available to be set and the role is not announced.
+- [standard] When the visible UI text is ambiguous, accessibility labels need to be more descriptive.
+
+## Navigation rail
+https://m3.material.io/components/navigation-rail/overview
+- [recommendation] Use navigation rails in medium, expanded, large, or extra-large window sizes
+- [recommendation] Can contain 3-7 destinations plus an optional FAB
+- [standard] Always put the rail in the same place, even on different screens of an app
+- [recommendation] The baseline navigation rail is no longer recommended
+- [recommendation] Active label on vertical items changed from on surface variant to secondary
+- [recommendation] The navigation rail can display navigation items, a menu, and a floating action button (FAB) in a vertical orientation.
+- [recommendation] There are two variants of navigation rails, collapsed and expanded, which can easily transform into each other when the menu button is selected.
+- [recommendation] The collapsed nav rail runs along the leading edge of the window, and should contain 3–7 navigation items.
+- [recommendation] It should not be hidden.
+- [recommendation] It can be used in medium to extra large breakpoints, such as tablets and desktop.
+- [recommendation] In  medium windows with few destinations, consider using a navigation bar instead.
+- [standard] Compact windows should always use a navigation bar.
+- [standard] The expanded navigation rail can be standard or modal, and should always open from a menu icon.
+- [recommendation] An expanded rail can reveal secondary destinations not visible when collapsed.
+- [recommendation] It’s best for larger windows with lots of available space.
+- [recommendation] The modal configuration overlaps the body content, and should be opened from a menu icon.
+- [recommendation] In immersive experiences, the expanded navigation rail can be hidden entirely, appearing only when the menu icon is selected.
+- [recommendation] The collapsed navigation rail should not be hidden.
+- [recommendation] The navigation rail should be placed on the leading edge of the window.
+- [recommendation] The container fill can be turned off so the nav rail appears directly on the surface.
+- [standard] When doing this, make sure all items have a minimum of 3:1 color contrast.
+- [standard] The navigation rail should always run vertically along the side of a layout.
+- [standard] Don’t make it horizontal.
+- [recommendation] Use a navigation bar for horizontal navigation.
+- [recommendation] Navigation rail items can be aligned as a group to the top or center of a layout.
+- [recommendation] On tablets, use center alignment to make it easier to reach items.
+- [standard] The menu icon and FAB should always be top-aligned.
+- [recommendation] The menu button can transition between the collapsed and expanded navigation rails.
+- [recommendation] Once expanded, the rail can reveal secondary destinations.
+- [recommendation] When the navigation rail is expanded, the menu icon should change to represent that it can be collapsed.
+- [recommendation] When nested within another component, such as the navigation rail, the FAB's resting elevation should be level 0.
+- [recommendation] The top of the rail can also be used for a logo, however avoid using logos that could be mistaken as buttons.
+- [standard] Don’t use a logo as a menu button to expand the navigation rail.
+- [recommendation] The active indicator hugs the label text in the expanded nav rail.
+- [recommendation] To achieve a similar style to the baseline navigation drawer, consider modifying the active indicator to fill the container.
+- [standard] The target area should always span the full width.
+- [standard] Navigation rail items must use icons that symbolize the content of their page.
+- [recommendation] The label text should be a short, meaningful description of each navigation destination and another way for users to understand an icon’s meaning.
+- [standard] All navigation items require a one word label text.
+- [recommendation] Avoid wrapping long labels when possible.
+- [recommendation] Labels should be short enough to not be truncated.
+- [standard] Don’t shrink the type scale to fit longer text labels.
+- [recommendation] Navigation rail icons can include badges to communicate dynamic information about the  destination, such as counts or status.
+- [recommendation] In expanded nav rails, the badge should be placed next to the label text.
+- [recommendation] A vertical divider can help separate the rail from app content.
+- [recommendation] The divider should be positioned on the edge of the rail container that’s adjacent to the app’s content area.
+- [standard] In adaptive layouts, the navigation rail should be placed outside any panes, always along the leading edge of the window.
+- [standard] Don’t place it within body content.
+- [recommendation] When the navigation rail is hidden, the body content can fill in the remaining space as long as the menu icon is still accessible.
+- [recommendation] Tabs can be used alongside a navigation rail to create an extra layer of visible navigation.
+- [recommendation] When moving from a large screen to a small screen, a navigation rail can transform into a navigation bar, providing the same quick access in a configuration that’s easier to use on smaller displays.
+- [standard] Never use the navigation rail and navigation bar simultaneously.
+- [standard] Only use navigation rails for medium breakpoints and larger.
+- [standard] Don’t use a navigation bar.
+- [recommendation] If there are more than five destinations, consider using a modal expanded nav rail instead.
+- [standard] Compact: Don’t use a standard navigation rail for compact layouts due to space constraints.
+- [recommendation] Use a navigation bar instead.
+- [recommendation] Medium: Use a navigation rail, especially if prioritizing persistent vertical navigation over maximizing vertical content space.
+- [recommendation] Expanded to extra-large: Use a navigation rail, not a navigation bar.
+- [recommendation] Consider available horizontal space and the number of destinations when choosing between standard and modal.
+- [recommendation] When the navigation rail transitions from collapsed to expanded, the contents of the page should automatically adjust to fit.
+- [recommendation] Extra destinations can be shown in an expanded nav rail.
+- [recommendation] Destinations in the navigation rail should remain visible and fixed when scrolling vertically.
+- [recommendation] If a layout scrolls horizontally, the rail can scroll off-screen or remain fixed.
+- [recommendation] To distinguish that content is scrolling underneath the rail, use a divider or add elevation to the rail.
+- [standard] Predictive back only applies to the modal expanded navigation rail.
+- [standard] Navigate between navigation destinations
+- [standard] Select a particular navigation destination from a set
+- [standard] Get appropriate feedback based on input type
+- [standard] The target area for expanded navigation rails spans the full width of the container, even though the active indicator visually hugs the content.
+- [standard] Use a filled icon for the active destination and outlined icons for inactive destinations.
+- [standard] Active and inactive icon colors need sufficient contrast against the container.
+- [standard] If an icon doesn’t have a filled style, use the semibold icon weight instead.
+- [standard] When someone sets their device to show a larger text size, the navigation rail items should grow vertically to accommodate larger labels while retaining the default padding.
+- [standard] To remain accessible, ensure the full label is always visible on-screen at up to 2x text sizing.
+- [standard] Beyond this size, text can truncate.
+- [standard] Use a filled icon for the selected destination to contrast with outlined icons for the non-selected destinations.
+- [standard] The accessibility label for a navigation item is typically the same as the adjacent text label.
+- [standard] When the visible UI text is ambiguous, accessibility labels need to be more descriptive.
+- [standard] Note: On Android Views (MDC-Android), a more descriptive accessibility label is not available and the role is not announced.
+
+## Progress indicators
+https://m3.material.io/components/progress-indicators/overview
+- [recommendation] Use the same configuration for all instances of a process (like loading)
+- [recommendation] Option to apply a wave to the active track for use cases that would benefit from increased expressiveness
+- [recommendation] Choose the visual style that best fits your product.
+- [recommendation] Use progress indicators to show the status of ongoing processes, such as loading an app, submitting a form, or saving updates.
+- [recommendation] When multiple items are loading, use a single progress indicator to show progress for the group.
+- [standard] Don’t add progress indicators to every activity.
+- [standard] Choose a loading or progress indicator that corresponds to the expected wait time and kind of process.
+- [recommendation] If the wait is very long, consider allowing people to navigate away from the page while the process finishes up.
+- [recommendation] Linear indicators are best when placed on the edge of a container.
+- [recommendation] Circular indicators are best when centered in an element.
+- [recommendation] A process should be represented by the same variant of progress indicator throughout the product.
+- [standard] When using a determinate indicator, the indicator must accurately represent the progress of what it's measuring.
+- [recommendation] Use indeterminate indicators to show that a process is happening, but the wait time is unknown.
+- [recommendation] As more information about a process becomes available, a progress indicator should change from indeterminate to determinate.
+- [recommendation] At low percentages where space is limited, this should appear as a dot to help people understand that there’s progress underway.
+- [recommendation] Use the shape that best fits the product’s tone.
+- [recommendation] The wavy shape can make longer processes feel less static and is best used when a more expressive style is appropriate.
+- [recommendation] When using the wavy shape, the overall height of the component changes.
+- [recommendation] At very small sizes, the wavy shape may not be as visible.
+- [standard] The stop indicator is required if the track has a contrast below 3:1 with its container or the surface behind the container.
+- [recommendation] Place a linear progress indicator along the edge of a container that’s loading.
+- [recommendation] If the container changes shape, place it on the edge that animates.
+- [recommendation] It can also be placed in the middle of a container.
+- [recommendation] Use a single progress indicator at the top of a page to show progress of the whole group.
+- [standard] Don’t add one for every element unless they’re activated independently.
+- [recommendation] Circular progress indicators should be centered directly on the container or page that's loading, such as a button or card.
+- [recommendation] When loading more items on a page, place the circular progress indicator in the empty space where the new content will appear, not overlapping existing content.
+- [recommendation] However, if the content does not take long to load, consider using a loading indicator instead.
+- [recommendation] A circular indicator can be placed in a button to show that the button’s action is currently in progress.
+- [recommendation] In very small buttons, use the flat shape since the wavy shape is not as visible at that size.
+- [standard] To ensure a minimum 3:1 contrast ratio, change the active indicator color to be the same color as the button’s icon or label text, and remove the track.
+- [recommendation] Linear progress indicators should be mirrored horizontally for products using right-to-left (RTL) languages.
+- [standard] Circular progress indicators don’t need to be mirrored.
+- [recommendation] They can range from 24dp to 240dp, depending on the placement and the breakpoint.
+- [standard] Avoid exceeding the minimum and maximum sizes.
+- [recommendation] The padding on each end should be 4dp minimum, but can be modified.
+- [standard] Navigate to the progress indicator
+- [standard] The active indicator, which displays progress, provides visual contrast of at least 3:1 against most background colors.
+- [standard] When integrated into another component, such as a button, make sure that the active indicator provides visual contrast of at least 3:1 against the other component.
+- [standard] For the active indicator, use the same color as the label text or icon.
+- [standard] The track should be removed.
+- [standard] For linear progress indicators, the stop indicator is required if the track has a contrast below 3:1 with its container or the surface behind the container.
+- [standard] Essentially, the end of the track must be easy to identify.
+- [standard] Since the progress indicator is a visual cue, it needs an accessibility label to describe the kind and amount of progress made.
+- [standard] Use the progress bar accessibility role, and write an accessibility label that describes the purpose of the progress indicator.
+- [standard] The label should include the process, such as "loading,” and the affected content, such as a page, article, or episode.
+
+## Radio button
+https://m3.material.io/components/radio-button/overview
+- [recommendation] Use radio buttons (not switches) when only one item can be selected from a list
+- [recommendation] Label should be scannable
+- [recommendation] Radio buttons are the recommended way to allow users to make a single selection from a list of options.
+- [recommendation] Only one radio button can be selected at a time.
+- [standard] Select a single option from a set
+- [recommendation] Avoid nesting radio buttons or using radio buttons to select multiple options.
+- [recommendation] Radio buttons are one of several selection controls, which allow people to make choices such as selecting options or switching settings on or off.
+- [recommendation] Switches and checkboxes are alternative selection controls that can be used to change settings or preferences.
+- [recommendation] Use radio buttons when there are five or fewer options.
+- [recommendation] Consider using a drop-down menu instead of radio buttons when it’s important to save space on a screen.
+- [standard] However, drop-down menus require additional steps for a person, both in the number of clicks and cognitive effort.
+- [standard] Always pair radio buttons with an adjacent label describing what the radio button selects.
+- [standard] Because only one radio button can be selected at a time, each choice must have its own label.
+- [standard] Radio buttons should be vertically listed and have one option always selected.
+- [recommendation] A radio button is successfully selected when a person clicks or taps either the radio button icon or the label.
+- [standard] Navigate to a radio button
+- [standard] Select a radio button
+- [standard] Get appropriate feedback based on input type
+- [recommendation] A radio button can be either selected or unselected.
+- [standard] A radio group can start with one radio button selected, or none selected.
+- [standard] Once a radio button is selected, the group can’t be deselected.
+- [standard] To let people opt out of their selection, either provide a Not applicable or No option radio button, or provide a separate way to deselect all radio buttons, like Clear selection.
+- [standard] Don't apply density to radio buttons by default.
+- [standard] Instead, give people a way to choose a higher density, like selecting a denser layout or changing the theme.
+- [recommendation] To ensure this density setting can be easily reverted when it's active, keep all targets to change it at a minimum of 48x48 CSS pixels each.
+- [standard] Shift+Tab instead focuses on the last radio if none are selected.
+- [standard] Use the arrows to navigate between options.
+- [standard] The accessibility label for a group of radio buttons is typically the same as its title.
+- [standard] The accessibility label for an individual radio button is typically the same as its adjacent text label.
+
+## Scroll fields
+https://m3.material.io/components/scroll-fields/overview
+- [recommendation] Three recommended sizes: small (1-2 digits), medium (3 digits), and large (4 digits)
+- [recommendation] Can be finite or an infinitely looping list
+- [recommendation] Can be combined to select different measurements and include multiple values
+- [standard] Scroll fields are an expressive way to select from a list of options.
+- [recommendation] They're best used for numbers, but can be customized to many different use cases.
+- [recommendation] Scroll fields can be used for time selection, as well as other units of measurement like distance, weight, or temperature.
+- [recommendation] Use scroll fields alongside other controls, like button groups, to set more specific filters or add greater choice.
+- [recommendation] If using scroll fields to choose time, use a time picker instead.
+- [recommendation] Multiple scroll fields can be placed side by side.
+- [recommendation] If each scroll field is tracking a different value, clearly label each field.
+- [recommendation] For accessibility, scroll fields should have an option to swap to text input for keyboard users.
+- [recommendation] Place this button near the scroll field.
+- [recommendation] The scroll field has different parts that can be customized.
+- [standard] Scrolled items snap to always be vertically centered.
+- [recommendation] When text input is selected, the numeric or standard keyboard can be used to select values.
+- [recommendation] For strings, the selection should auto-complete based on the initial character entered.
+- [recommendation] Any errors should appear below the scroll fields, and should highlight the incorrect value.
+- [standard] Material recommends only using up to four digits in scroll fields.
+- [recommendation] However, more digits can still be added as needed.
+- [recommendation] Avoid very long lists in scroll fields, such as consecutive numbers with five or more digits.
+- [recommendation] Values should be quick to scroll to.
+- [recommendation] To avoid excessive scrolling time, add intervals between values, or use a different component for precise entry, like a text field.
+- [recommendation] Whenever possible, place scroll fields inline with content.
+- [recommendation] When scroll fields are inline, people can easily see surrounding content.
+- [recommendation] When scroll fields can’t be placed inline, use a popup container like a non-modal dialog.
+- [recommendation] Modal dialogs should be used rarely, when the UI is too cluttered for a non-modal dialog.
+- [recommendation] On larger screens, consider increasing scroll field height and width to more comfortably fill the containers they’re placed within.
+- [recommendation] Scroll fields can be customized to have a fixed size, or to adapt in size depending on the space they’re placed in.
+- [standard] Select or enter values and units of measurement
+- [standard] Enter measurement selection manually using input fields
+- [standard] Any scroll field needs a way to also input text with a keyboard, like a toggle button next to the scroll fields, or a separate text field.
+- [recommendation] Consider using a similar pattern.
+- [standard] Targets for inactive values need to maintain a minimum height of 48dp, which stretches outside the container by default.
+
+## Search
+https://m3.material.io/components/search/overview
+- [recommendation] Use search for navigating a product with queries
+- [recommendation] A search bar can include a leading search icon, hinted search text, and optional trailing icons
+- [standard] Search can display suggested keywords or phrases as a person types
+- [recommendation] Use a search app bar to provide an emphasized, global entry-point
+- [standard] Search has a new visual style, motion, and more flexibility for trailing icons.
+- [standard] Search bar and search view are now collectively named search
+- [recommendation] Styles: Search can be contained (recommended) or divided
+- [recommendation] Gaps can separate results into groups
+- [standard] Search helps people find information quickly.
+- [recommendation] Use search for products with many items to manage, such as files or messages.
+- [standard] Search bar: Use to search contents in a specific view, like Search your messages
+- [standard] Search app bar: Use this app bar variant when search is the primary, global function
+- [standard] Search icon button: Use when search is a secondary action or not the main focus
+- [standard] Search suggestions can appear before text is entered
+- [standard] Search results can show as someone is typing or after a search is executed
+- [recommendation] Individual elements maintain their own interaction states when search is focused
+- [recommendation] If search is the primary action, focused search can be a standalone destination reached from a navigation bar.
+- [standard] Search suggestions and results both appear in a list component by default.
+- [standard] Filter chips to narrow down results
+- [recommendation] Use gaps to separate a list of suggestions or results into groups.
+- [recommendation] More on using gaps in lists
+- [recommendation] Avoid changing the container behavior.
+- [standard] Search bars use the surface container high color role.
+- [recommendation] Avoid using a surface container high color on a surface container background.
+- [recommendation] This can cause the search bar to blend in, making it difficult for people to find.
+- [standard] To ensure proper contrast, use surface container roles that are more than one step apart.
+- [recommendation] A search bar should have one or two trailing icons or icon buttons.
+- [recommendation] Provide a short description of the information people can search, like Search replies or Search your messages.
+- [recommendation] The search bar position and alignment should scale with the layout, and stay close to the searchable content.
+- [recommendation] Docked layout: Best for medium and expanded windows
+- [standard] Search suggestions or results should swap from full-screen in compact windows to docked in larger breakpoints.
+- [standard] Scroll away with content, then reappear when a person begins scrolling up
+- [standard] Type a query and press Enter
+- [standard] Select a suggestion or result without querying a search
+- [standard] Search results appear in a list below the bar, and scroll beneath the bar.
+- [standard] For accessibility, focused search needs a clear status indicator that it’s searching content, like a search icon or Results label.
+- [recommendation] When search results are queried, the input text should remain visible, but not in focus.
+- [standard] Search detaches from the screen edge to signal the full-screen layout will minimize
+- [standard] Navigate to and focus on a search bar
+- [standard] View the hinted search text or persistent label
+- [standard] When search suggestions and results appear, the screen reader must announce the change.
+- [standard] The hinted search text should be used as the accessibility label describing the search bar.
+- [standard] Leading and trailing icon buttons should be labeled according to their accessibility guidance.
+- [standard] Search suggestions and results use the list component.
+- [standard] For accessibility labels, follow the list accessibility guidelines.
+
+## Segmented buttons
+https://m3.material.io/components/segmented-buttons/overview
+- [recommendation] Segmented buttons are no longer recommended in the Material 3 expressive update.
+- [recommendation] For those who have updated, use the connected button group instead, which has mostly the same functionality but with an updated visual design.
+- [recommendation] Segmented buttons can contain icons, label text, or both
+- [recommendation] Two variants: single-select and multi-select
+- [recommendation] Use for simple choices between two to five items (for more items or complex choices, use chips)
+- [recommendation] The segmented button is no longer recommended.
+- [recommendation] Use the connected button group instead.
+- [recommendation] Segmented buttons help people select options, switch views, or sort elements.
+- [recommendation] Single-select
+- [recommendation] Multi-select
+- [recommendation] Segmented buttons can have 2-5 segments.
+- [recommendation] Each segment is clearly divided and contains label text, an icon, or both.
+- [recommendation] Icons may be used as labels by themselves or alongside text.
+- [standard] If an icon is used without label text, it must clearly communicate the option it represents.
+- [recommendation] Labels should be short and succinct.
+- [recommendation] If a label is too long to fit within its segment, consider using an icon alone.
+- [recommendation] Use a single-select segmented button to select one option from a set, switch between views, or sort elements from up to five options.
+- [recommendation] Use a multi-select segmented button to select or sort from two to five options.
+- [standard] Unlike single-select, selection is not required and a user may concurrently select anywhere from all to none of the options.
+- [recommendation] Segmented buttons should have adequate margins from the edge of the viewport or frame.
+- [standard] On larger screens, set a maximum padding for all button segments so the set doesn't fill the screen.
+- [recommendation] Segmented buttons can be placed on other components, such as bottom sheets or full-screen dialogs.
+- [recommendation] When using both icons and label text in segmented buttons, the icon label is replaced by the checkmark icon when the segment is selected.
+- [standard] Navigate to and activate segmented buttons with assistive tech
+- [standard] For single-select segments, Space or Enter will select or unselect the focused segment.
+- [standard] Select an unselected segment
+- [standard] Select all of the segments
+- [standard] Segmented buttons are clusters of similar components, so the outline should have at least a 3:1 contrast ratio with the background or surface.
+- [standard] Make sure color isn’t the only way to show selection.
+- [standard] Focus will start in the first segment.
+- [standard] For single select and multi-select, the first segment will be focused regardless of selection state.
+- [standard] The accessibility label for a segmented button comes from the visible label text on such as Relevance and Distance.
+- [standard] If the segmented button displays icons without label text, the accessibility label describes the action that the button is expressing, such as Inexpensive for one currency symbol.
+- [recommendation] Single-select segmented buttons behave like radio buttons: only one option can be selected at a time.
+- [standard] The label is Radiogroup.
+- [recommendation] Multi-select buttons behave like checkboxes: more than one option can be selected.
+- [standard] The label is Checkbox.
+
+## Side sheets
+https://m3.material.io/components/side-sheets/overview
+- [recommendation] Use side sheets to provide optional content and actions without interrupting the main content
+- [recommendation] People can navigate to another region within the sheet
+- [recommendation] Side sheets can contain a back icon for navigation
+- [recommendation] They provide a consistent and predictable surface for contextual actions and information.
+- [standard] They can display the same kinds of content as standard side sheets, but must be dismissed in order to interact with the underlying content.
+- [standard] The container is the only required element of a side sheet.
+- [recommendation] Icon buttons can provide ways to exit a side sheet or move to a different experience.
+- [standard] Because the primary content behind or beside a side sheet is always visible, it’s important to provide affordances for leaving a side sheet and returning to the primary content.
+- [recommendation] A close icon button is highly recommended, increases accessibility, and makes focused side sheets easier to close.
+- [recommendation] Use elevation, fill, and tone to call attention to specific actions.
+- [recommendation] Dividers can separate different kinds of content and create distinct regions in a side sheet.
+- [recommendation] Side sheets can display a wide variety of content and layouts, ranging from a list of actions to supplemental content in a tabular layout.
+- [recommendation] Side sheets have a default width, but can be resized depending on the needs of the layout.
+- [recommendation] In right-to-left (RTL) languages, side sheets should appear on the left edge of the window with all elements reversed.
+- [recommendation] Side sheets can vertically scroll independent of the rest of the UI.
+- [standard] Side sheets cannot scroll horizontally.
+- [standard] The side sheet and its content always scales in the direction of the gesture
+- [standard] Material requires that a close affordance, such as a close icon button, is always present within a side sheet.
+- [recommendation] Actions within a side sheet can be focused by tab order using a keyboard or switch control.
+
+## Sliders
+https://m3.material.io/components/sliders/overview
+- [recommendation] Sliders should present the full range of available values
+- [recommendation] The slider value should take effect immediately
+- [recommendation] Optional inset icon (standard slider only)
+- [recommendation] Sliders are used to select values along a track.
+- [recommendation] Sliders can use icons or labels to represent a numeric or relative scale.
+- [standard] Changes made with sliders must take effect immediately, so people can understand the effects of their selection as they're moving the slider.
+- [recommendation] Standard sliders select one value from a range of values.
+- [recommendation] Use this when the slider should start from zero or the beginning of a sequence.
+- [recommendation] Centered sliders select a value from a positive and negative value range.
+- [recommendation] Use this when zero, or the default value, is in the middle of the range.
+- [recommendation] Range sliders select two values on one slider to create a range.
+- [standard] Use this when defining a minimum and maximum value.
+- [recommendation] Avoid using range sliders vertically, as this can add too much cognitive load.
+- [recommendation] The track shows the full range of values that can be selected on the slider.
+- [standard] The active section of the track is from the minimum value to the handle.
+- [standard] The inactive section of the track is from the handle to the maximum value, or outside the two handles of a range slider.
+- [recommendation] The handle can be moved along the track to choose a value.
+- [standard] When sliders have two handles, the handles choose the minimum and maximum values in a range.
+- [standard] For range sliders, only one value should be shown at a time.
+- [standard] If the value is shown elsewhere, the indicator is not required.
+- [recommendation] Instead of showing the built-in value label, a separate text input field can be added outside of the slider.
+- [recommendation] If this is added, the slider and value in this text field should automatically update to match each other.
+- [standard] Make sure people can tab to the text field directly after the slider.
+- [recommendation] Stop indicators show which predetermined values can be chosen on the slider.
+- [recommendation] Avoid having too many stop indicators on a slider, because it can become visually crowded and difficult to adjust the value.
+- [standard] All sliders have stops at the end of the inactive track to ensure at least a 3:1 contrast with the background.
+- [recommendation] If the inactive track has this level of contrast already, the end stops can be removed.
+- [recommendation] Icons or text can be added outside the slider to indicate the range of values and make the slider more accessible.
+- [recommendation] This can be used instead of a stop indicator.
+- [recommendation] Sliders can be oriented either horizontally or vertically, depending on what is best for your use case.
+- [recommendation] Standard sliders that are M, L, or XL can include an icon within the track.
+- [recommendation] This icon should illustrate what the slider controls.
+- [recommendation] Avoid adding inset icons to XS or S sliders.
+- [recommendation] Consider swapping which icon is displayed at zero, like a volume icon becoming a mute icon.
+- [standard] Don’t use inset icons on centered or range sliders.
+- [recommendation] Use larger sizes to increase the targets and provide a larger visual emphasis.
+- [standard] The active and inactive tracks should always be the same size.
+- [recommendation] XL sliders should be reserved for hero moments, where the slider itself is the most important element on the page.
+- [standard] Select a value by dragging the handle.
+- [standard] Select a value by selecting part of the track.
+- [standard] Select a value using the keyboard.
+- [standard] Navigate to a slider
+- [standard] Select a range by controlling a handle along a track
+- [standard] Get appropriate feedback based on input type
+- [standard] The slider handle shrinks in width and the value appears to provide a visual cue to the user that the handle is being pressed.
+- [standard] When tapped or dragged, the handle width shrinks to provide interaction feedback, and the value appears.
+- [standard] The slider value can then be adjusted using the arrow keys or other keyboard navigation options.
+- [standard] Use visual anchors so the end of the slider’s inactive track has at least 3:1 contrast with the background.
+- [recommendation] Alternatively, icons or other elements that have a 3:1 contrast with the background can be used to indicate the ends of the slider’s inactive track.
+- [standard] The accessibility label for a slider is typically the same as the slider's adjacent text label.
+- [standard] It should have the slider role.
+
+## Snackbar
+https://m3.material.io/components/snackbar/overview
+- [recommendation] Can disappear on their own or remain on screen until the user takes action
+- [standard] People can browse the page content without being required to interact with the snackbar.
+- [standard] Only one snackbar may be displayed at a time.
+- [recommendation] A snackbar can contain a single action.
+- [standard] Choose the right component based on the importance of the message.
+- [recommendation] This component messaging strategy can help avoid overusing snackbars.
+- [recommendation] When to use snackbars
+- [standard] Snackbars communicate messages that are minimally interruptive and don’t require user action.
+- [standard] | Dialog | High priority | Required: Dialogs block app usage until the user takes a dialog action or exits the dialog (if available)
+- [standard] On web, auto-dismissing snackbars are inaccessible for people with low vision or who require additional time to perceive information.
+- [standard] Information in auto-dismissing snackbars must also be communicated using another accessible method inline or near the action that triggered the snackbar.
+- [recommendation] Snackbars contain a text label that directly relates to the process being performed.
+- [recommendation] In compact breakpoints, the text label can contain up to two lines of text.
+- [recommendation] Containers should be completely opaque, so that text labels remain legible.
+- [recommendation] Snackbars can display a single text button that lets users take action on a process performed by the app.
+- [standard] Snackbars shouldn’t be the only way to access a core use case, to make an app usable.
+- [recommendation] Snackbars should be placed at the bottom of a UI, in front of the main content.
+- [recommendation] In some cases, snackbars can be nudged upwards to avoid overlapping with other UI elements near the bottom, such as FABs or docked toolbars.
+- [recommendation] Avoid placing a snackbar in front of frequently used touch targets or navigation.
+- [standard] To ensure accessibility for keyboard users on the web, avoid positioning the snackbar in a way that completely obscures actionable elements.
+- [standard] Snackbars can span the entire width of the screen only when a UI does not use persistent navigation components like app bars or navigation bars.
+- [recommendation] Snackbars that span the entire width of a UI can push up FABs when they appear.
+- [recommendation] Snackbars should appear above FABs.
+- [recommendation] In compact breakpoints, snackbars should expand vertically from 48dp to 64dp to accommodate one or two lines of text, while maintaining a  fixed distance from the leading, trailing, and bottom edges of the screen.
+- [recommendation] On medium and expanded breakpoints, like tablet and desktop, snackbars should scale horizontally to accommodate longer text strings, keeping in mind that the ideal line length for text is typically between 40-60 characters.
+- [recommendation] Snackbars use a flexible distance from the trailing edge of the screen.
+- [recommendation] Whenever possible, snackbars on medium and large displays should aim for a single line of text with an  optional button.
+- [recommendation] In wider layouts, snackbars can be left-aligned or center-aligned if they are consistently placed on the same spot at the bottom of the screen.
+- [standard] Snackbars appear without warning, but they don’t block users from interacting with page content.
+- [recommendation] Snackbars without actions can auto-dismiss after 4–10 seconds, depending on platform.
+- [recommendation] Avoid using auto-dismissing snackbars on web unless there's also inline feedback.
+- [recommendation] Snackbars with actions should remain on the screen until the user takes an action on the snackbar, or dismisses it.
+- [standard] Consecutive snackbars must appear one at a time.
+- [recommendation] However, a snackbar with updated information can immediately replace an outdated snackbar.
+- [standard] Move focus to an actionable snackbar
+- [standard] Take action on a snackbar using assistive technology
+- [standard] This way, users can read and interact with it at their own pace.
+- [standard] Snackbars without actions can auto-dismiss after a sufficient amount of time, however this can still present difficulties on web without additional feedback.
+- [standard] Snackbars use a color intended to stand out against UI elements.
+- [standard] Use the default color mapping to avoid color conflict issues.
+- [recommendation] On web, auto-dismissing snackbars can be difficult to navigate for people with low vision or who require additional time to perceive information.
+- [standard] Information in auto-dismissing snackbars must also be communicated inline or near the action that triggered the snackbar.
+- [standard] Note: Material Web doesn't yet include the snackbar component.
+- [standard] When a snackbar appears, announce the message but don't move focus.
+- [standard] Don't automatically move focus.
+- [standard] Don't trap focus in the snackbar.
+- [standard] Users should be able to freely navigate in and out.
+- [standard] On web, a shortcut should exist for users to move focus to snackbars with actions (like Alt+G).
+- [standard] Ensure that this shortcut is clearly documented, like in a help article.
+- [standard] Ideally, focus should either return to the element that triggered the snackbar, or go to the next most logical element on the page.
+- [standard] On Android Compose, focus may move to the nearest visible element, or to the first actionable item on the page.
+- [standard] Snackbars should be announced once they appear on the screen, but shouldn’t grab focus or prevent people from completing their current task.
+- [standard] On Android and web, use a live region with a polite (queued) announcement instead of an assertive announcement.
+- [standard] On iOS 17+, snackbars use polite announcements by default.
+- [standard] If a snackbar appears when the app is launched, it should be announced after the page’s title, but not receive focus.
+
+## Split buttons
+https://m3.material.io/components/split-button/overview
+- [recommendation] Use to show an action with a menu of related actions
+- [recommendation] It can be used alongside other buttons of the same size.
+- [recommendation] Split buttons have five recommended sizes.
+- [recommendation] Split buttons can be used alongside other buttons and button groups.
+- [recommendation] Split buttons can be of different sizes from other buttons on the page, especially since they take up more space.
+- [recommendation] The split button typically opens a menu, but can be customized to open other components like cards.
+- [recommendation] The leading button should be brief, just one or two words, with an icon that best matches the action.
+- [standard] The trailing button should always have the expand and collapse icon since it rotates when selected.
+- [recommendation] Avoid modifying the icon.
+- [recommendation] When using the split button with a menu, align the menu with the trailing button when possible.
+- [standard] Depending on breakpoint, scroll position, and other factors, the menu may need to appear elsewhere around the button.
+- [standard] Always try to align it with one of the edges of the button.
+- [recommendation] The menu should be 4dp from the split button.
+- [standard] Navigate to each button and interact with them
+- [standard] Navigate to any element opened by the trailing button
+- [standard] Each button in the split button needs a minimum target area of 48x48dp.
+- [standard] Extra small and small split buttons are shorter than 48dp, so the target areas around them need to be at least 48dp tall.
+- [standard] Focus should land on the leading button then move to the trailing button.
+- [standard] This can depend on the operating system’s settings.
+- [standard] The accessibility label for the leading button is the same as buttons.
+- [standard] The trailing icon button should have an extra state or similar label indicating that the menu is expanded or collapsed.
+- [standard] Label the button to clearly indicate that there are more options.
+- [standard] The label of the secondary button should indicate that it provides additional choices related to the action of the main button.
+- [standard] For instance, if the main button says "Watch later," the secondary button should be something like "More watch options."
+- [standard] Label the opened menu according to the menu accessibility guidance.
+
+## Switch
+https://m3.material.io/components/switch/overview
+- [recommendation] Use switches (not radio buttons) if the items in a list can be independently controlled
+- [recommendation] Switches are the best way to let people adjust settings
+- [standard] Make sure the switch’s selection (on or off) is visible at a glance
+- [recommendation] Switches are best used to adjust settings and other standalone options.
+- [recommendation] The effects of a switch should start immediately, without needing to save.
+- [standard] Toggle a single item on or off
+- [recommendation] Opposing options are when only one option in a set can be selected at a time, like a list or map view.
+- [recommendation] Use a connected button group instead.
+- [recommendation] Use checkboxes to select multiple related options in a list.
+- [recommendation] Use radio buttons to select a single option in a list.
+- [recommendation] Use switches to select standalone or more verbose options in a list, like settings.
+- [recommendation] The switch handle can contain an optional icon.
+- [recommendation] Icons can be used to visually emphasize the switch’s selection.
+- [recommendation] The icon’s meaning should be clear and unambiguous to help the people understand whether switch is on or off.
+- [standard] Switches should always be paired with an inline label describing what the switch controls when selected.
+- [standard] Navigate to a switch with a keyboard or switch input
+- [standard] Toggle the switch on and off
+- [standard] Get appropriate feedback based on input type documented under Interaction & style
+- [standard] Don't apply density to switches by default — this lowers their targets below our best practice of 48x48 CSS pixels.
+- [standard] Instead, give people a way to choose a higher density, like selecting a denser layout or changing the theme.
+- [standard] To ensure that this density setting can easily be reverted when it's active, keep all targets to change it at a minimum 48x48 CSS pixels each.
+- [standard] The accessibility label for a switch uses the adjacent label text if implemented correctly.
+- [standard] When the visible UI text is ambiguous, accessibility labels need to be more descriptive.
+- [recommendation] Consider making the adjacent label text more descriptive when possible.
+- [standard] This reduces the need for different accessibility text.
+
+## Tabs
+https://m3.material.io/components/tabs/overview
+- [recommendation] Use tabs to group content into helpful categories
+- [recommendation] Tabs can horizontally scroll, so a UI can have as many tabs as needed
+- [recommendation] Place tabs next to each other as peers
+- [recommendation] Use tabs to group related content, not sequential content.
+- [recommendation] Its contents can be fixed or scrollable.
+- [standard] It should always extend the full width of the window, with each tab equal in size.
+- [recommendation] Content may scroll under the container.
+- [recommendation] Icons should be simple and recognizable.
+- [recommendation] Use caution when representing tab content with icons alone, as an icon’s meaning may not be clear.
+- [recommendation] Text labels should clearly and succinctly describe the content within the tab.
+- [recommendation] Labels can use a second line if needed, with truncated text.
+- [recommendation] Alternatively, scrollable tabs can allow room for longer titles.
+- [recommendation] When using scrollable tabs, the first visible tab should be offset by 52dp from the left side of the device for both web and mobile.
+- [recommendation] The width of each tab is defined by the length of its text label.
+- [recommendation] Avoid using inconsistent padding on each tab.
+- [recommendation] Badges can be used on primary or secondary tabs to show notifications or updates related to a specific tab.
+- [recommendation] Limit badge content to four characters, including a "+".
+- [recommendation] Once the user views the relevant content in the tab, the badge value should update or the badge should disappear entirely.
+- [recommendation] Small and large badges can both be used with tabs.
+- [standard] Read the badge guidance for more details.
+- [recommendation] Primary tabs should be used when just one set of tabs is needed.
+- [recommendation] These tabs use a simpler style of indicator, but their function is identical to primary tabs.
+- [standard] Secondary tabs should always be placed below primary tabs.
+- [standard] For fixed tabs, the maximum width for each tab should be determined by the width of the widest tab.
+- [recommendation] The group of tabs should use a fluid margin and align to the center or leading edge of the body region.
+- [recommendation] Avoid using more than four tabs at once.
+- [recommendation] The inactive and active states of a tab can inherit a hover, focus, and pressed state.
+- [recommendation] They are best for switching between related content quickly, such as between transportation methods in a map.
+- [recommendation] To navigate between tabs, users can swipe left or right within the content area.
+- [recommendation] Use caution when placing other swipeable content (such as interactive maps or list items) in the content area.
+- [standard] When a set of tabs can't fit on screen, use scrollable tabs.
+- [recommendation] Scrollable tabs can use longer text labels and a larger number of tabs.
+- [recommendation] They are best used for browsing on touch interfaces.
+- [recommendation] When a screen scrolls up and down through content, tabs can either be fixed to the top of the screen, or scroll off the screen.
+- [standard] Select an action or destination from an off-screen tab
+- [standard] Maintain access to primary actions when the content is in a scrolled state
+- [standard] When a set of tabs cannot fit on screen, scrollable tabs are used.
+- [standard] Users can also use arrow/tab to navigate through.
+- [standard] It's not recommended to loop a tab set where it scrolls infinitely.
+- [standard] This can trap users who are navigating linearly with a screen reader.
+- [standard] To select an individual tab, users tap or press space/enter.
+- [standard] Horizontal scrolling tabs meet accessibility requirements because they need to increase in width to respond to label text without affecting the layout, and horizontal scrolling is necessary to view those labels.
+- [standard] Within the tab menu, the user is able to arrow/tab through the menu items, Space or Enter to select an item, or tab to exit the active state
+- [standard] Don't apply density to tabs by default — this lowers their targets below our best practice of 48x48 CSS pixels.
+- [standard] Instead, give people a way to choose a higher density, like selecting a denser layout or changing the theme.
+- [recommendation] To ensure that this density setting can be easily reverted when it's active, keep all the targets to change it at minimum 48x48 CSS pixels each.
+- [standard] When the visible UI text is ambiguous, or there is no visible UI text, accessibility labels need to be more descriptive.
+
+## Text fields
+https://m3.material.io/components/text-fields/overview
+- [recommendation] The text field’s state (empty, populated, error) should be visible at a glance
+- [standard] Keep labels and error messages brief and actionable
+- [recommendation] Moved label on outlined text field to match filled text field placement
+- [recommendation] Label text changed from primary to on surface variant.
+- [recommendation] Use a text field for entering text into a UI, such as contact or payment information.
+- [standard] They should only span full-width on compact windows.
+- [recommendation] Use multiple panes on large and extra-large windows to shorten the fields.
+- [recommendation] Filled text fields should be used by default.
+- [standard] Only use outlined text fields when filled text fields have low contrast.
+- [standard] Use only one kind of text field variant per form.
+- [standard] Don't use when a long response is needed.
+- [recommendation] Use to keep initial layouts compact while adapting to changing size.
+- [recommendation] On web, use instead of multi-line fields to encourage longer responses.
+- [recommendation] Spacing between standard text fields should be consistent and balanced.
+- [standard] The minimum space of 20dp allows for error messages and supporting text without shifting surrounding content.
+- [standard] Text fields need label text to inform people what information is requested.
+- [standard] Don’t truncate label text or wrap it to multiple lines.
+- [standard] Always be visible
+- [standard] Move to the top of the container when focused or filled
+- [standard] All required fields must be clearly identified.
+- [standard] A note explaining all fields are required or optional
+- [standard] "Required" or “Optional” as supporting text
+- [standard] Adding an asterisk to required fields, and an explanation of the asterisk, ideally in the same color
+- [standard] Use prefix and suffix text to show entry limits and what kind of information is required.
+- [recommendation] Input text can be right aligned when using a suffix.
+- [recommendation] Supporting text should ideally be one line, but can wrap to multiple lines.
+- [standard] It should always be visible.
+- [recommendation] Use character or word counters when text fields have length limits.
+- [standard] Read-only text fields display pre-filled text that can’t be edited.
+- [standard] Use supporting text to mark as read-only.
+- [standard] If only one error is possible, error text should describe how to fix it
+- [recommendation] If multiple errors are possible in the same field, error text should describe how to fix the most likely error
+- [recommendation] Use an error icon when showing an error state.
+- [recommendation] Icons, buttons, and images can be added to text fields.
+- [recommendation] Text fields can have nested icon buttons for actions like date pickers or microphone input.
+- [standard] Make sure the button and text field both meet minimum tap targets.
+- [standard] An image can help contextualize the required input, such as a credit card type.
+- [standard] Images must be 24dp in height, allowing for optimal top and bottom padding within the field.
+- [recommendation] Instead, consider using columns, multi-pane layouts, or containers to limit the maximum width of the text field.
+- [recommendation] All elements of the text field, including text entry and icon placement, should be reversed in right-to-left (RTL) languages.
+- [standard] Only reverse icon symbols according to the bidirectionality & RTL guidelines.
+- [recommendation] Text fields can be customized to group a small number of related text fields together, making content easier to digest.
+- [standard] It must be set for each use.
+- [standard] Only group three text fields or fewer.
+- [recommendation] If more fields are needed, use drop down fields for additional options.
+- [recommendation] Error text on connected fields should appear below the impacted text field, pushing down the next connected field.
+- [recommendation] Once the error is resolved, the text fields should reconnect.
+- [standard] Error text on connected text fields must be one line only.
+- [recommendation] If the error text looks like it may wrap to a second line, use standard text fields instead.
+- [standard] Navigate to and activate a text field
+- [standard] Navigate to and select interactive icons
+- [standard] Label moving upward
+- [standard] Label and input text must provide at least 4:5:1 contrast with the background and container color.
+- [standard] Icons must provide at least 3:1 contrast.
+- [standard] The accessibility label for a text field is the same as the text field label text.
+- [standard] Icon button labels should explain the action, like Show password, or Hide password.
+- [standard] When an icon isn’t a button, label the status or intent, like Error.
+- [standard] Supporting text should be included as helper text description, like the aria-describedby field on web.
+- [standard] As a fallback, the main label can contain both label text and supporting text.
+- [standard] The character counter's accessibility label tells people how many characters they can enter into the text field.
+- [standard] Asterisks can be used to mark required fields.
+- [standard] When using an asterisk in the label text, include it in the accessibility label.
+
+## Time pickers
+https://m3.material.io/components/time-pickers/overview
+- [recommendation] Time pickers can be placed on a page, embedded directly within lists and sheets, or presented as modals
+- [recommendation] Use scroll pickers inline, dial pickers in a modal, and have an option to swap these to input pickers for text input
+- [recommendation] Can adapt to 12-hour and 24-hour time, horizontal or vertical orientations
+- [standard] Only use for selecting hours and minutes
+- [standard] Make sure time can easily be selected on a mobile device
+- [recommendation] Removed select time label
+- [recommendation] They can be placed inline with other content, on surfaces like bottom sheets, side sheets, menus, or in modal dialogs.
+- [recommendation] Whenever possible, place time pickers inline so surrounding content remains visible.
+- [recommendation] The scroll time picker is a compact way to select time.
+- [recommendation] It’s best placed inline with other content, but can also be used on surfaces like a sheet, menu, or modal dialog.
+- [recommendation] Use scroll time pickers instead of dial pickers when you want people to see surrounding content.
+- [standard] Scroll time pickers can toggle to input time pickers.
+- [recommendation] Similar to scroll time picker, it can be used inline or modal, on any kind of surface.
+- [standard] Both the dial and scroll time pickers are built to toggle to input time pickers to ensure accessible time entry.
+- [standard] Dial time pickers are the most engaging way to select time, but they take up the most space, and are only available in modal dialogs, not inline.
+- [recommendation] Avoid using dial time pickers for granular time selection, such as milliseconds for a stopwatch application.
+- [recommendation] Dial time pickers can toggle to input time pickers.
+- [recommendation] The input selector can be toggled from either the dial or scroll selector using the keyboard icon button.
+- [standard] Toggle back to dial picker with a clock icon.
+- [standard] Toggle back to scroll picker with a swipe icon.
+- [recommendation] The time picker should auto-adjust to 24-hour time settings, removing the AM and PM buttons, and adding the inner dial.
+- [recommendation] Only use time pickers when any time can be chosen, down to the minute.
+- [recommendation] If people only need to choose from preset times or intervals, consider using a simpler, smaller component like a button group, menu, or combo box.
+- [recommendation] Typography can be customized for more expressive time selection experiences, such as stretching, narrowing, and rounding the text.
+- [standard] When using narrower and larger typography, use taller scroll field heights so the surrounding options are at least half-visible.
+- [standard] When customizing color, make sure both active and inactive values maintain the required contrast ratio with the scroll field background.
+- [standard] When in a modal dialog, the time picker container should always be visible, appearing above other screen elements in front of a scrim.
+- [standard] An icon button must be present to toggle from a dial or scroll time picker to an input time picker.
+- [standard] If not using the built-in toggle, make sure a toggle is placed nearby.
+- [recommendation] Whenever possible, place time pickers inline with content, rather than as a modal dialog.
+- [recommendation] On touch devices, when time pickers can't be placed inline, consider using a scroll time picker in a menu.
+- [recommendation] Time pickers can be in modal dialogs above a scrim.
+- [recommendation] However, modals should be used rarely, when the UI is too cluttered for more components.
+- [standard] Dial time pickers are only available in modals.
+- [standard] Scroll and input time pickers can resize to fit the container they’re placed in.
+- [recommendation] Each field should resize evenly.
+- [recommendation] Dial time pickers should swap orientation or variant depending on the breakpoint and available vertical space.
+- [recommendation] Avoid adding scrolling to dial time pickers.
+- [recommendation] When vertical space is reduced, like rotating a phone, swap to the landscape dial picker to avoid scrolling or cutting off the dial
+- [standard] Swipe the scroll fields to select a time value.
+- [recommendation] Values snap into place when released.
+- [standard] Tap the inactive value above or below to navigate to it.
+- [recommendation] Once hour is selected by dial, the minutes field will activate to then select minutes by dial.
+- [recommendation] Selecting either field will reactivate the corresponding dial to select another option.
+- [standard] Select a text field to activate the keyboard entry and input a time value.
+- [recommendation] Errors should appear below the time picker, and highlight the invalid field with an error color scheme.
+- [recommendation] When appearing in a modal, time pickers use appearing and disappearing transitions similar to dialogs.
+- [standard] Select or enter hours, minutes, seconds, or milliseconds
+- [standard] Choose between 12-hour or 24-hour clock format
+- [standard] Enter time selection directly using input fields
+- [standard] Material requires time pickers to allow direct time entry through text input in addition to the scroll and dial selector.
+- [standard] Allowing text input makes it easier for those using keyboard inputs rather than touch screens.
+- [standard] Targets for a scroll field’s inactive values need to be at least 48dp high.
+- [standard] The tap targets for the AM/PM button and input toggle need to be at least 48x48dp.
+- [standard] Targets for each dial item need to be at least 48x48dp.
+- [recommendation] The AM/PM buttons use a radio group role, as only one can be selected at a time.
+- [standard] | Accessibility label
+- [standard] Toggle dial picker
+- [standard] Toggle scroll picker
+- [standard] Use arrow keys to toggle between AM and PM, and Enter to select.
+- [standard] Enter on the hour or minute field will allow selection of specific numbers.
+
+## Toolbars
+https://m3.material.io/components/toolbars/overview
+- [recommendation] Use the vibrant color style for greater emphasis
+- [recommendation] Can display a wide variety of control types, like buttons, icon buttons, and text fields
+- [recommendation] Can be paired with FABs to emphasize certain actions
+- [standard] Don’t show at the same time as a navigation bar
+- [recommendation] The bottom app bar is no longer recommended and should be replaced with the docked toolbar, which functions similarly, but is shorter and has more flexibility.
+- [recommendation] Flexibility: Can hold many elements and components.
+- [recommendation] Can be paired with FAB.
+- [recommendation] Bottom app bar is still available, but not recommended
+- [recommendation] Use a toolbar to provide actions related to the current page.
+- [recommendation] Toolbars can contain many actions and can scale to show more actions in larger windows.
+- [recommendation] It’s best used for global actions that remain the same across multiple pages.
+- [recommendation] It’s best used for contextual actions relevant to the body content or the specific page.
+- [recommendation] The baseline bottom app bar is no longer recommended, but is still supported.
+- [standard] When actions don’t fit in a toolbar, add a menu.
+- [recommendation] A low-emphasis color scheme best used for focusing attention on the body content.
+- [recommendation] It can also indicate a temporary change in the page behavior, such as entering edit mode.
+- [recommendation] Consider using alternative color roles to create greater or lesser emphasis depending on the needs of the app.
+- [recommendation] The toolbar and navigation bar are both placed at the bottom of the window, so should not be shown at the same time.
+- [recommendation] Floating toolbars can be used as tabs between related subsequent pages in the product hierarchy.
+- [recommendation] Consider the existing app hierarchy when using a toolbar for local navigation.
+- [recommendation] Avoid redundant or confusing navigation combinations in the same view.
+- [recommendation] Avoid applying rounded corners to the container.
+- [recommendation] This can imply the container expands or changes upon interaction.
+- [standard] As long as there's a minimum of 16dp padding on the leading and trailing edge, arrange controls inside however you see fit.
+- [standard] All elements need a minimum 48x48dp target area to be accessible.
+- [recommendation] Be cautious of including too many controls as it can be overwhelming.
+- [recommendation] The floating toolbar’s container should be fully visible on screen.
+- [recommendation] If more actions are needed, use an overflow menu.
+- [recommendation] If the content beneath the toolbar is visually distinct, elevation can be removed.
+- [recommendation] These slots can be populated by buttons, icon buttons, images, text fields, or any kind of custom component.
+- [recommendation] Icon buttons provide an even hierarchy of controls.
+- [recommendation] Mixing in a filled icon button can help add emphasis to a single action.
+- [recommendation] Visually emphasizing a single action more than others is an effective way to create hierarchy and guide people to controls they use most often.
+- [recommendation] Avoid emphasizing more than one action at a time.
+- [recommendation] Use different icon button color styles, such as filled, tonal, and standard
+- [recommendation] Use wide and narrow icon buttons
+- [recommendation] Avoid using square icon buttons in floating toolbars.
+- [recommendation] Square buttons can be used in the docked toolbar.
+- [recommendation] A FAB can be placed next to a floating toolbar to present one high-priority action alongside a unified set of toolbar actions.
+- [recommendation] Use a FAB for the highest-priority action in the view, or to complement the controls.
+- [standard] Only place docked toolbars at the bottom of the window.
+- [standard] If using other bottom-aligned elements, such as a navigation bar, don't use a docked toolbar.
+- [recommendation] Floating toolbars can be horizontal or vertical.
+- [standard] Horizontal toolbars should have a minimum 16dp margin from the edge of the window.
+- [recommendation] In larger breakpoints, floating toolbars can be vertical and placed on either side of the screen.
+- [standard] Vertical toolbars should have a minimum 24dp margin.
+- [standard] To keep vertical toolbars compact, don’t use wide icon buttons.
+- [recommendation] Use narrow or default icon buttons instead.
+- [recommendation] Vertical toolbars should be positioned opposite the navigation rail to balance out the screen and keep actions easy to access.
+- [recommendation] When showing a navigation rail and vertical floating toolbar at once, use the centered configuration of the navigation rail.
+- [standard] The docked toolbar should always span 100% of the screen width.
+- [recommendation] In compact breakpoints, elements in the toolbar should be evenly spaced.
+- [recommendation] On web and large screens, the docked toolbar can be rounded.
+- [recommendation] Dividers can be used to organize large amounts of items.
+- [standard] Only shrink the height and use extra small buttons if vertical space is limited.
+- [standard] The container should only be as big as needed to hold the items inside before reaching the 16dp margin.
+- [recommendation] As the breakpoint expands, more actions can be revealed.
+- [recommendation] The floating toolbar width can also be capped to keep it smaller and hide more elements.
+- [recommendation] Vertical toolbars aren’t recommended for compact windows.
+- [recommendation] They take up a significant area of the screen and may feel visually overwhelming, especially on screens with complex layouts.
+- [standard] Only use them when the screen is simple or when the toolbar has a few controls.
+- [recommendation] In larger breakpoints, floating toolbars can be aligned to opposite edges of the screen so they're easy to reach and group similar actions.
+- [recommendation] Stylistic differences can help emphasize each toolbar’s purpose and clarify hierarchy.
+- [standard] Don’t use multiple toolbars in compact windows.
+- [recommendation] Instead, use one toolbar for all actions.
+- [recommendation] Actions at the trailing edge of the toolbar can collapse into an overflow menu at smaller breakpoints, and become visible again at larger sizes.
+- [standard] In right-to-left (RTL) languages, mirror individual items that need it, like icons and text direction.
+- [recommendation] Docked toolbars can either remain on the screen during scroll, or animate offscreen.
+- [recommendation] Floating toolbars can remain on the screen, animate offscreen, or collapse into a single, high-emphasis action on scroll.
+- [recommendation] On Jetpack Compose, the floating toolbar can collapse to a FAB or key action on scroll.
+- [standard] Don't collapse actions and scroll at the same time.
+- [standard] Navigate and activate any actions in the toolbar
+- [standard] Select a destination from a menu
+- [standard] Activate a back button
+- [standard] Maintain access to toolbar controls when the content is scrolled or collapsed
+- [standard] Focus lands on the first interactive element.
+- [standard] Use Tab to navigate through all other actions.
+- [standard] On web, the toolbar container should have the toolbar role.
+- [recommendation] On mobile, it can be a generic container.
+- [standard] All actions inside the toolbar should follow their respective accessibility guidelines.
+
+## Tooltips
+https://m3.material.io/components/tooltips/overview
+- [recommendation] Use tooltips to add additional context to a button or other UI element
+- [recommendation] Use plain tooltips to describe elements or actions of icon buttons
+- [recommendation] Use rich tooltips to provide more details, like describing the value of a feature
+- [recommendation] Rich tooltips can include an optional title, link, and buttons
+- [recommendation] They're best used for labelling UI elements with no text, like icon-only buttons and fields.
+- [recommendation] Rich tooltips provide additional context about a UI element.
+- [recommendation] They can optionally contain a subhead, buttons, and hyperlinks.
+- [recommendation] Rich tooltips are best used for longer text like definitions or explanations.
+- [standard] Keep subheads brief, ideally to one line.
+- [recommendation] They should summarize or describe the message of the rich tooltip.
+- [recommendation] Subheads are important to include when the rich tooltip appears automatically, like when the page loads.
+- [recommendation] Rich tooltips can have up to two text buttons.
+- [recommendation] These should be brief and relevant to the message in the supporting text.
+- [standard] Keep buttons short so they can be side by side.
+- [recommendation] Avoid stacking them when possible.
+- [recommendation] They adjust position to avoid going off screen.
+- [recommendation] The position of the tooltip adjusts in increments of 8dp to avoid going off-screen.
+- [recommendation] On desktop, tooltips may appear centered below the parent element and remain visible while moving within the target region.
+- [standard] Persistent rich tooltips only appear when clicked or tapped.
+- [recommendation] Both plain and rich tooltips disappear 1.5 seconds after navigating away from the target region.
+- [recommendation] Persistent rich tooltips remain active even when leaving the target region.
+- [standard] They only disappear once a person interacts with another UI element.
+- [recommendation] When appearing on page load, the tooltip can introduce and explain new features on various parent elements.
+- [recommendation] Avoid using persistent rich tooltips on icon buttons.
+- [standard] Activate a tooltip with a keyboard or switch input
+- [standard] Plain and rich tooltips without required actions should remain on screen long enough for people to receive the information without disrupting their existing flow or task.
+- [standard] Tooltips can appear when an actionable element, like a button or navigation rail, is hovered or focused.
+- [standard] Rich tooltips can also appear by selecting an element instead of hovering or focusing on it.
+- [standard] Tooltip containers should not block important information or prevent a person from completing an action.
+- [standard] Focus order within the rich tooltip moves top to bottom between interactive elements.
+- [standard] Avoid trapping screen reader and keyboard focus on rich tooltips.
+- [standard] Tooltips should have the Tooltip role, or similar.
+- [standard] Label all elements in the tooltip according to their own accessibility guidance.

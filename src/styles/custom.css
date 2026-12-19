@@ -1,0 +1,19 @@
+/* Minimal theme tuning on top of Starlight defaults. */
+
+/* Accent palette: accessible against both themes. */
+:root {
+  --sl-color-accent-low: #1e3a5f;
+  --sl-color-accent: #4d8dff;
+  --sl-color-accent-high: #d6e4ff;
+}
+
+:root[data-theme='light'] {
+  --sl-color-accent-low: #d6e4ff;
+  --sl-color-accent: #1d4ed8;
+  --sl-color-accent-high: #0b1f4b;
+}
+
+/* Slightly wider reading measure for long research pages. */
+.sl-markdown-content {
+  --sl-content-width: 52rem;
+}
